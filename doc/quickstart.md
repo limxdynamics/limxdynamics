@@ -1,6 +1,6 @@
 # Quick Start
 
-[中文](quickstart_cn.md) · [Back to profile](../README.md)
+[中文](quickstart_cn.md) · [日本語](quickstart_ja.md) · [한국어](quickstart_ko.md) · [Back to profile](../README.md)
 
 Every LimX stack follows the same pattern: a **MuJoCo simulator** and an **RL controller** run as two processes and talk through the LimX SDK ([limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)) on `127.0.0.1`. To go from simulation to a real robot, you only change that address. So the fastest way in is to watch a trained policy run in simulation — no robot and no GPU needed.
 

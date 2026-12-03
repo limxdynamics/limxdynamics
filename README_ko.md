@@ -53,7 +53,7 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 
 ## 빠른 시작
 
-**[10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기(영어) →](doc/quickstart.md)**
+**[10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기 →](doc/quickstart_ko.md)**
 
 설치 없이: [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)에서 Hugging Face의 공식 정책으로 브라우저에서 바로 로봇을 조종해 보세요.
 
