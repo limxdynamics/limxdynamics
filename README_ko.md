@@ -63,7 +63,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 
 **[Awesome LimX: LimX 로봇으로 만든 논문, 코드, 데이터셋, 대회 성적, 산업 도입 사례 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_ko.md)**
 
-로봇별로 찾기: [TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_ko.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_ko.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_ko.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_ko.md) · [P1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/P1_ko.md) · [W1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/W1_ko.md)
+로봇별로 찾기: [TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_ko.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_ko.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_ko.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_ko.md)
 
 ## 오픈소스 프로젝트
 

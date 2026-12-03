@@ -63,7 +63,7 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 
 **[Awesome LimX：LimX のロボットを使った論文、コード、データセット、競技成績、産業導入事例 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_ja.md)**
 
-ロボット別に探す：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_ja.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_ja.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_ja.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_ja.md) · [P1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/P1_ja.md) · [W1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/W1_ja.md)
+ロボット別に探す：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_ja.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_ja.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_ja.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_ja.md)
 
 ## オープンソースプロジェクト
 

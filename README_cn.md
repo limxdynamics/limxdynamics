@@ -63,7 +63,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 
 **[Awesome LimX：基于逐际动力机器人的论文、代码、数据集、比赛成绩和行业应用 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_cn.md)**
 
-按机型查找：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_cn.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_cn.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_cn.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_cn.md) · [P1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/P1_cn.md) · [W1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/W1_cn.md)
+按机型查找：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_cn.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_cn.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_cn.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_cn.md)
 
 ## 开源项目
 
