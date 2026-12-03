@@ -8,12 +8,12 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 
 ## 选择你的机器人
 
-| 机型 | 简介 | 没有机器人也能试 |
-|---|---|---|
-| [**TRON1**](#tron1) | 双足机器人，有点足、足底、轮足三种形态 | 在 MuJoCo 里让它走起来（约 10 分钟） |
-| [**TRON2**](#tron2) | 模块化机器人：足底或轮足双足、双臂，以及 DASF 人形组合形态；分 TRON2A 和 TRON2B | 在 MuJoCo 里让它走起来 |
-| [**Oli**（HU_D04）](#oli) | 全尺寸人形机器人，31 个关节 | 在 MuJoCo 里站立、挥手、行走 |
-| [**Luna**（HU_L04）](#luna) | 人形机器人，27 个关节，可做跳舞等全身动作 | 30 秒看模型；动作训练需要 NVIDIA GPU |
+| 机型 | 简介 | 没有机器人也能试 | 浏览器里直接玩，免安装 |
+|---|---|---|---|
+| [**TRON1**](#tron1) | 双足机器人，有点足、足底、轮足三种形态 | 在 MuJoCo 里让它走起来（约 10 分钟） | [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) |
+| [**TRON2**](#tron2) | 模块化机器人：足底或轮足双足、双臂，以及 DASF 人形组合形态；分 TRON2A 和 TRON2B | 在 MuJoCo 里让它走起来 | [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) |
+| [**Oli**（HU_D04）](#oli) | 全尺寸人形机器人，31 个关节 | 在 MuJoCo 里站立、挥手、行走 | [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) |
+| [**Luna**（HU_L04）](#luna) | 人形机器人，27 个关节，可做跳舞等全身动作 | 30 秒看模型；动作训练需要 NVIDIA GPU | [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer) |
 
 <a id="tron1"></a>
 

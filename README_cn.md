@@ -55,6 +55,8 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 **[十分钟指南：先在仿真里跑起一个训练好的策略 →](doc/quickstart_cn.md)**
 
+什么都不想装？直接在浏览器里遥控机器人：[TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)，运行的就是 Hugging Face 上的官方策略。
+
 LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制器**是两个进程，通过 [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel) 在 `127.0.0.1` 上通信；把地址换成机器人 IP，同一份代码就能驱动真机。
 
 ## 用 LimX 做了什么

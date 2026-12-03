@@ -55,6 +55,8 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 **[10-minute guide: run a trained policy in simulation →](doc/quickstart.md)**
 
+No install at all: drive a robot in your browser with [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer), running the official policies on Hugging Face.
+
 Every LimX stack is the same two-process pattern — a **MuJoCo simulator** and an **RL controller** talking over the [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel) on `127.0.0.1`. Point the controller at a robot IP instead and the same code drives real hardware.
 
 ## Built with LimX

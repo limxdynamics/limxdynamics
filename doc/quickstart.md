@@ -8,12 +8,12 @@ Every LimX stack follows the same pattern: a **MuJoCo simulator** and an **RL co
 
 ## Choose your robot
 
-| Robot | What it is | Try it without a robot |
-|---|---|---|
-| [**TRON1**](#tron1) | Biped with point-foot, sole-foot and wheel-foot variants | Walk it in MuJoCo (~10 min) |
-| [**TRON2**](#tron2) | Modular robot: sole-foot or wheel-foot biped, dual arm, or the DASF humanoid composite; TRON2A and TRON2B | Walk it in MuJoCo |
-| [**Oli** (HU_D04)](#oli) | Full-size humanoid, 31 joints | Stand, wave and walk in MuJoCo |
-| [**Luna** (HU_L04)](#luna) | Humanoid, 27 joints, whole-body motion such as dancing | Look at the model in 30 s; motion training needs an NVIDIA GPU |
+| Robot | What it is | Try it without a robot | In your browser, no install |
+|---|---|---|---|
+| [**TRON1**](#tron1) | Biped with point-foot, sole-foot and wheel-foot variants | Walk it in MuJoCo (~10 min) | [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) |
+| [**TRON2**](#tron2) | Modular robot: sole-foot or wheel-foot biped, dual arm, or the DASF humanoid composite; TRON2A and TRON2B | Walk it in MuJoCo | [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) |
+| [**Oli** (HU_D04)](#oli) | Full-size humanoid, 31 joints | Stand, wave and walk in MuJoCo | [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) |
+| [**Luna** (HU_L04)](#luna) | Humanoid, 27 joints, whole-body motion such as dancing | Look at the model in 30 s; motion training needs an NVIDIA GPU | [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer) |
 
 <a id="tron1"></a>
 
