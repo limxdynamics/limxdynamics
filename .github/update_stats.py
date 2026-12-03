@@ -490,7 +490,7 @@ def main():
     # Bump the cache-bust query on the README chart URLs so GitHub's image
     # proxy re-fetches the new SVG instead of serving a stale cached copy.
     ts = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
-    for p in ("README.md", "README_cn.md"):
+    for p in ("README.md", "README_cn.md", "README_ja.md", "README_ko.md"):
         bump_readme_cache_bust(p, ts)
 
     print("series_points=%d total_stars=%d -> stars.svg / stars-dark.svg" % (len(rows), stars))
