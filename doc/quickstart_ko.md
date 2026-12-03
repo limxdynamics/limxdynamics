@@ -1,4 +1,4 @@
-# 빠른 시작
+<h1 align="center">빠른 시작</h1>
 
 <p align="center"><a href="quickstart.md">English</a> · <a href="quickstart_cn.md">中文</a> · <a href="quickstart_ja.md">日本語</a> · <a href="../README_ko.md">프로필로 돌아가기</a></p>
 

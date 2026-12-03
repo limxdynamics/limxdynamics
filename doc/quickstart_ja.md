@@ -1,4 +1,4 @@
-# クイックスタート
+<h1 align="center">クイックスタート</h1>
 
 <p align="center"><a href="quickstart.md">English</a> · <a href="quickstart_cn.md">中文</a> · <a href="quickstart_ko.md">한국어</a> · <a href="../README_ja.md">プロフィールに戻る</a></p>
 

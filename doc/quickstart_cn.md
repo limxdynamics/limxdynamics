@@ -1,4 +1,4 @@
-# 快速上手
+<h1 align="center">快速上手</h1>
 
 <p align="center"><a href="quickstart.md">English</a> · <a href="quickstart_ja.md">日本語</a> · <a href="quickstart_ko.md">한국어</a> · <a href="../README_cn.md">返回首页</a></p>
 
