@@ -1,6 +1,6 @@
 # 快速上手
 
-[English](quickstart.md) · [日本語](quickstart_ja.md) · [한국어](quickstart_ko.md) · [返回首页](../README_cn.md)
+<p align="center"><a href="quickstart.md">English</a> · <a href="quickstart_ja.md">日本語</a> · <a href="quickstart_ko.md">한국어</a> · <a href="../README_cn.md">返回首页</a></p>
 
 LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制器**是两个进程，通过 LimX SDK（[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)）在 `127.0.0.1` 上通信；把这个地址换成机器人 IP 就是真机部署。所以最快的入门方式，就是先在仿真里看一个训练好的策略跑起来——不需要机器人，也不需要 GPU。
 

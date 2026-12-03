@@ -1,6 +1,6 @@
 # クイックスタート
 
-[English](quickstart.md) · [中文](quickstart_cn.md) · [한국어](quickstart_ko.md) · [プロフィールに戻る](../README_ja.md)
+<p align="center"><a href="quickstart.md">English</a> · <a href="quickstart_cn.md">中文</a> · <a href="quickstart_ko.md">한국어</a> · <a href="../README_ja.md">プロフィールに戻る</a></p>
 
 LimX のスタックはすべて同じ構成です。**MuJoCo シミュレーター**と **RL コントローラー**の 2 つのプロセスが、LimX SDK（[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)）を介して `127.0.0.1` で通信します。シミュレーションから実機に移るときは、このアドレスを変えるだけです。いちばん早い入り方は、学習済みのポリシーがシミュレーションで動くところを見ることです。ロボットも GPU も要りません。
 

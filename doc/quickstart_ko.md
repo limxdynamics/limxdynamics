@@ -1,6 +1,6 @@
 # 빠른 시작
 
-[English](quickstart.md) · [中文](quickstart_cn.md) · [日本語](quickstart_ja.md) · [프로필로 돌아가기](../README_ko.md)
+<p align="center"><a href="quickstart.md">English</a> · <a href="quickstart_cn.md">中文</a> · <a href="quickstart_ja.md">日本語</a> · <a href="../README_ko.md">프로필로 돌아가기</a></p>
 
 LimX의 모든 스택은 같은 구조입니다. **MuJoCo 시뮬레이터**와 **RL 컨트롤러** 두 프로세스가 LimX SDK([limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel))를 통해 `127.0.0.1`에서 통신합니다. 시뮬레이션에서 실제 로봇으로 옮길 때는 이 주소만 바꾸면 됩니다. 가장 빠른 시작 방법은 학습된 정책이 시뮬레이션에서 움직이는 모습을 직접 보는 것입니다. 로봇도 GPU도 필요 없습니다.
 
