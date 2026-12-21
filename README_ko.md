@@ -51,7 +51,7 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
   </picture>
 </p>
 
-## 빠른 시작
+<h2 align="center" id="빠른-시작">빠른 시작</h2>
 
 **[10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기 →](doc/quickstart_ko.md)**
 
@@ -59,18 +59,18 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 
 LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬레이터**와 **RL 컨트롤러**가 [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel)를 통해 `127.0.0.1`에서 통신합니다. 접속 대상을 로봇 IP로 바꾸면 같은 코드로 실제 로봇을 구동할 수 있습니다.
 
-## LimX로 만든 것들
+<h2 align="center" id="limx로-만든-것들">LimX로 만든 것들</h2>
 
 **[Awesome LimX: LimX 로봇으로 만든 논문, 코드, 데이터셋, 대회 성적, 산업 도입 사례 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_ko.md)**
 
 로봇별로 찾기: [TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_ko.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_ko.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_ko.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_ko.md)
 
-## 오픈소스 프로젝트
+<h2 align="center" id="오픈소스-프로젝트">오픈소스 프로젝트</h2>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
 <p align="center"><sub>제휴 및 구매 문의: <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
 
-### TRON2
+<h3 align="center" id="tron2">TRON2</h3>
 
 모듈형 로봇 — TRON2A와 TRON2B 두 가지 버전이 있으며, 솔 풋 이족, 휠 풋 이족, 양팔, 상하 조합 DASF 휴머노이드로 구성할 수 있습니다.
 
@@ -84,7 +84,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **비전 파지 데모 실행하기** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp) (WFYG_TRON2A; OpenCV, CPU만 사용) | — |
 | **자율 내비게이션** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2) (ROS 2 Humble; TRON2 휠 풋) · [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
-### TRON1
+<h3 align="center" id="tron1">TRON1</h3>
 
 이족 로봇 — TRON1A와 TRON1B 두 가지 버전이 있으며, 포인트 풋, 솔 풋, 휠 풋 이족으로 구성할 수 있습니다.
 
@@ -97,7 +97,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **지도 작성, 위치 추정, 내비게이션** | [tron1-ss](https://github.com/limxdynamics/tron1-ss) (LiDAR SLAM, ROS Noetic) |
 | **로봇과 대화하기** | [tron1-agent](https://github.com/limxdynamics/tron1-agent) (음성 명령, LLM 대화, TTS) |
 
-### Oli
+<h3 align="center" id="oli">Oli</h3>
 
 풀사이즈 휴머노이드 — 31자유도(다리 2×6, 허리 3, 팔 2×7, 머리 2). 정밀 손 장착 시 최대 53개 관절.
 
@@ -109,7 +109,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **RL 정책 배포하기** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp) (순수 C++) · [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros) (ROS 1) · [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2) (ROS 2) |
 | **사람의 동작 리타기팅하기** | [GMR](https://github.com/limxdynamics/GMR) |
 
-### Luna
+<h3 align="center" id="luna">Luna</h3>
 
 풀사이즈 휴머노이드 — 27자유도(다리 2×6, 허리 3, 팔 2×5, 머리 2). 춤 같은 전신 동작을 수행.
 
@@ -119,7 +119,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **사람의 동작 리타기팅하기** | [GMR](https://github.com/limxdynamics/GMR) |
 | **동작 정책 학습하기(춤)** | [luna-beyondmimic](https://github.com/limxdynamics/luna-beyondmimic) (BeyondMimic, Isaac Lab) |
 
-### SDK 및 도구
+<h3 align="center" id="sdk-및-도구">SDK 및 도구</h3>
 
 공용 도구와 인프라.
 
@@ -132,7 +132,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **터미널 / AI 에이전트에서 명령하기** | [limx-cli](https://github.com/limxdynamics/limx-cli) (CLI + Scratch, JSON 출력) |
 | **Flux 학습 프로젝트 / 작업 관리하기** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli) (Flux CLI `gm`: 프로젝트·학습 작업 생성, 실행, 로그, 체크포인트) |
 
-### VLA 프레임워크(FluxVLA)
+<h3 align="center" id="vla-프레임워크fluxvla">VLA 프레임워크(FluxVLA)</h3>
 
 구현지능을 위한 올인원 VLA 엔지니어링 플랫폼 — 데이터, 학습, 평가부터 실제 로봇 배포까지 전 과정을 아우릅니다. 다양한 VLA / WAM 모델, LIBERO·RoboCasa GR1·RoboTwin 같은 벤치마크, Franka(단팔/양팔)와 Oli 전신 같은 실제 로봇을 지원합니다.
 
@@ -144,7 +144,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **양팔 협동 매니퓰레이션 시뮬레이션·데이터 수집·평가** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (Isaac Sim 4.5.0: 스킬 조합, 자동 데이터 수집, 벤치마크 평가) |
 | **정책 벤치마크** | [FluxThemis](https://github.com/FluxVLA/FluxThemis) (시뮬레이션 + 실제 로봇, 단일 모델 인터페이스) |
 
-### 생태계와 커뮤니티
+<h3 align="center" id="생태계와-커뮤니티">생태계와 커뮤니티</h3>
 
 | | 프로젝트 |
 |---|---|

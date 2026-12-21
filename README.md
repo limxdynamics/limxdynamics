@@ -51,7 +51,7 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
   </picture>
 </p>
 
-## Quick Start
+<h2 align="center" id="quick-start">Quick Start</h2>
 
 **[10-minute guide: run a trained policy in simulation →](doc/quickstart.md)**
 
@@ -59,18 +59,18 @@ No install at all: drive a robot in your browser with [TRON1 Teleop](https://hug
 
 Every LimX stack is the same two-process pattern — a **MuJoCo simulator** and an **RL controller** talking over the [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel) on `127.0.0.1`. Point the controller at a robot IP instead and the same code drives real hardware.
 
-## Built with LimX
+<h2 align="center" id="built-with-limx">Built with LimX</h2>
 
 **[Awesome LimX: papers, code, datasets, competition results and industry deployments built on LimX robots →](https://github.com/limxdynamics/awesome-limx)**
 
 Find work for your robot: [TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna.md)
 
-## Open Source Projects
+<h2 align="center" id="open-source-projects">Open Source Projects</h2>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
 <p align="center"><sub>For partnership and procurement inquiries, contact <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
 
-### TRON2
+<h3 align="center" id="tron2">TRON2</h3>
 
 Modular robot — available as TRON2A and TRON2B; can be configured as a sole-foot biped, a wheel-foot biped, a dual-arm setup, or a DASF humanoid combining upper and lower body.
 
@@ -84,7 +84,7 @@ Modular robot — available as TRON2A and TRON2B; can be configured as a sole-fo
 | **Run a visual-grasp demo** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp) (WFYG_TRON2A; OpenCV, CPU-only) | — |
 | **Navigate autonomously** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2) (ROS 2 Humble; TRON2 wheeled-legged) · [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
-### TRON1
+<h3 align="center" id="tron1">TRON1</h3>
 
 Biped robot — available as TRON1A and TRON1B; can be configured as a point-foot, sole-foot or wheel-foot biped.
 
@@ -97,7 +97,7 @@ Biped robot — available as TRON1A and TRON1B; can be configured as a point-foo
 | **Map, localize and navigate** | [tron1-ss](https://github.com/limxdynamics/tron1-ss) (LiDAR SLAM, ROS Noetic) |
 | **Talk to the robot** | [tron1-agent](https://github.com/limxdynamics/tron1-agent) (voice commands, LLM dialogue, TTS) |
 
-### Oli
+<h3 align="center" id="oli">Oli</h3>
 
 Full-size humanoid — 31 DoF (legs 2×6, waist 3, arms 2×7, head 2); up to 53 joints with dexterous hands.
 
@@ -109,7 +109,7 @@ Full-size humanoid — 31 DoF (legs 2×6, waist 3, arms 2×7, head 2); up to 53 
 | **Deploy RL policy** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp) (plain C++) · [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros) (ROS 1) · [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2) (ROS 2) |
 | **Retarget human motion** | [GMR](https://github.com/limxdynamics/GMR) |
 
-### Luna
+<h3 align="center" id="luna">Luna</h3>
 
 Full-size humanoid — 27 DoF (legs 2×6, waist 3, arms 2×5, head 2); whole-body motion such as dancing.
 
@@ -119,7 +119,7 @@ Full-size humanoid — 27 DoF (legs 2×6, waist 3, arms 2×5, head 2); whole-bod
 | **Retarget human motion** | [GMR](https://github.com/limxdynamics/GMR) |
 | **Train a motion policy (dance)** | [luna-beyondmimic](https://github.com/limxdynamics/luna-beyondmimic) (BeyondMimic, Isaac Lab) |
 
-### SDK & Tools
+<h3 align="center" id="sdk--tools">SDK &amp; Tools</h3>
 
 Shared tools and infrastructure.
 
@@ -132,7 +132,7 @@ Shared tools and infrastructure.
 | **Command from a terminal / AI agent** | [limx-cli](https://github.com/limxdynamics/limx-cli) (CLI + Scratch, JSON output) |
 | **Manage Flux training projects / tasks** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli) (Flux CLI `gm`: create, run, monitor, logs and checkpoints) |
 
-### VLA framework (FluxVLA)
+<h3 align="center" id="vla-framework-fluxvla">VLA framework (FluxVLA)</h3>
 
 One-stop VLA engineering platform for embodied intelligence — from data and training to real-robot deployment. Supports a range of VLA / WAM models, benchmarks such as LIBERO, RoboCasa GR1 and RoboTwin, and real robots including Franka (single/dual arm) and Oli whole-body.
 
@@ -144,7 +144,7 @@ One-stop VLA engineering platform for embodied intelligence — from data and tr
 | **Simulate, collect data and benchmark dual-arm collaborative manipulation** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (Isaac Sim 4.5.0: skill composition, automatic data collection, benchmark evaluation) |
 | **Benchmark policies** | [FluxThemis](https://github.com/FluxVLA/FluxThemis) (sim + real, one model interface) |
 
-### Ecosystem & community
+<h3 align="center" id="ecosystem--community">Ecosystem &amp; community</h3>
 
 | | Project |
 |---|---|

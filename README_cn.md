@@ -51,7 +51,7 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
   </picture>
 </p>
 
-## 快速上手
+<h2 align="center" id="快速上手">快速上手</h2>
 
 **[十分钟指南：先在仿真里跑起一个训练好的策略 →](doc/quickstart_cn.md)**
 
@@ -59,18 +59,18 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制器**是两个进程，通过 [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel) 在 `127.0.0.1` 上通信；把地址换成机器人 IP，同一份代码就能驱动真机。
 
-## 用 LimX 做了什么
+<h2 align="center" id="用-limx-做了什么">用 LimX 做了什么</h2>
 
 **[Awesome LimX：基于逐际动力机器人的论文、代码、数据集、比赛成绩和行业应用 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_cn.md)**
 
 按机型查找：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_cn.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_cn.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_cn.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_cn.md)
 
-## 开源项目
+<h2 align="center" id="开源项目">开源项目</h2>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91%E8%80%85%E7%BE%A4-%E6%89%AB%E7%A0%81%E5%8A%A0%E5%85%A5%20%C2%B7%20%E8%A6%86%E7%9B%96%E5%85%A8%E9%83%A8%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信开发者社区"></a></p>
 <p align="center"><sub>合作采购请联系 <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
 
-### TRON2
+<h3 align="center" id="tron2">TRON2</h3>
 
 模块化机器人 — 分 TRON2A 和 TRON2B 两个版本，可配置为足底双足、轮足双足、双臂，或上下半身组合成 DASF 人形。
 
@@ -84,7 +84,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **看视觉抓取 demo 跑起来** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（WFYG_TRON2A；OpenCV，纯 CPU） | — |
 | **自主导航** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble；TRON2 轮足构型）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
-### TRON1
+<h3 align="center" id="tron1">TRON1</h3>
 
 双足机器人 — 分 TRON1A 和 TRON1B 两个版本，可配置为点足、足底、轮足三种形态。
 
@@ -97,7 +97,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **建图、定位、导航** | [tron1-ss](https://github.com/limxdynamics/tron1-ss)（激光 SLAM 与路径规划） |
 | **和机器人对话** | [tron1-agent](https://github.com/limxdynamics/tron1-agent)（语音指令、大模型对话、TTS） |
 
-### Oli（HU_D04）
+<h3 align="center" id="olihu_d04">Oli（HU_D04）</h3>
 
 全尺寸人形机器人 — 31 自由度（双腿 2×6、腰 3、双臂 2×7、头 2）；装配灵巧手后最多 53 个关节。
 
@@ -109,7 +109,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **部署 RL 策略** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp)（纯 C++）· [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros)（ROS 1）· [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2)（ROS 2） |
 | **把人体动作重定向到机器人** | [GMR](https://github.com/limxdynamics/GMR) |
 
-### Luna（HU_L04）
+<h3 align="center" id="lunahu_l04">Luna（HU_L04）</h3>
 
 全尺寸人形机器人 — 27 自由度（双腿 2×6、腰 3、双臂 2×5、头 2）；可做跳舞等全身动作。
 
@@ -119,7 +119,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **把人体动作重定向到机器人** | [GMR](https://github.com/limxdynamics/GMR) |
 | **教它学一段动作** | [luna-beyondmimic](https://github.com/limxdynamics/luna-beyondmimic)（BeyondMimic，Isaac Lab） |
 
-### SDK 与工具
+<h3 align="center" id="sdk-与工具">SDK 与工具</h3>
 
 共享工具和基础设施。
 
@@ -132,7 +132,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **命令行 / AI Agent 操控** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch，JSON 输出） |
 | **管理 Flux 训练项目 / 任务** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（Flux CLI `gm`：创建、运行、监控训练任务，查看日志与检查点） |
 
-### VLA 框架（FluxVLA）
+<h3 align="center" id="vla-框架fluxvla">VLA 框架（FluxVLA）</h3>
 
 面向具身智能的一站式 VLA 工程平台 —— 从数据、训练、评测到真机部署的完整流程。支持多种 VLA / WAM 模型，LIBERO、RoboCasa GR1、RoboTwin 等基准，以及 Franka 单/双臂、Oli 全身等真机。
 
@@ -144,7 +144,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **双臂协同操作仿真、数据采集与评测** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（Isaac Sim 4.5.0：技能组合、自动数据采集、基准评测） |
 | **评测策略** | [FluxThemis](https://github.com/FluxVLA/FluxThemis)（仿真与真机统一评测） |
 
-### 生态与社区
+<h3 align="center" id="生态与社区">生态与社区</h3>
 
 | | 项目 |
 |---|---|
