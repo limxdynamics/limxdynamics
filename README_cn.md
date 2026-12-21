@@ -53,14 +53,16 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 <h2 align="center" id="快速上手">快速上手</h2>
 
-<p align="center"><sub><b>不用装软件，也不用买机器人。</b>点一张卡片，就能在浏览器里用 Hugging Face 上的官方策略玩机器人。</sub></p>
+<p align="center"><sub><b>不用装软件，也不用买机器人。</b>下面是四款机器人的在线体验，点下方的链接就能玩。</sub></p>
 
 <p align="center">
-  <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><img src="doc/quickstart-cards/tron1.cn.png" width="220" alt="TRON1 Teleop — 点足、足底、轮足三种形态随时切换，键盘控制走路、转弯。"></a>
-  <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><img src="doc/quickstart-cards/tron2.cn.png" width="220" alt="TRON2 Teleop — 足底、轮足、双臂三种形态随时切换，键盘控制移动。"></a>
-  <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><img src="doc/quickstart-cards/oli.cn.png" width="220" alt="Oli Teleop — 全尺寸人形，键盘控制走路，按一下还会挥手打招呼。"></a>
-  <a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><img src="doc/quickstart-cards/luna.cn.png" width="220" alt="Luna Viewer — 3D 查看 Luna，播放一段舞蹈，也能自己拖动每个关节。"></a>
+  <img src="doc/quickstart-cards/tron1.cn.png" width="220" alt="TRON1 Teleop — 点足、足底、轮足三种形态随时切换，键盘控制走路、转弯。">
+  <img src="doc/quickstart-cards/tron2.cn.png" width="220" alt="TRON2 Teleop — 足底、轮足、双臂三种形态随时切换，键盘控制移动。">
+  <img src="doc/quickstart-cards/oli.cn.png" width="220" alt="Oli Teleop — 全尺寸人形，键盘控制走路，按一下还会挥手打招呼。">
+  <img src="doc/quickstart-cards/luna.cn.png" width="220" alt="Luna Viewer — 3D 查看 Luna，播放一段舞蹈，也能自己拖动每个关节。">
 </p>
+
+**在浏览器里打开：** [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)
 
 **想在本地跑？** [十分钟指南：先在仿真里跑起一个训练好的策略 →](doc/quickstart_cn.md)
 
