@@ -80,6 +80,8 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 <h2 align="center" id="用-limx-做了什么">用 LimX 做了什么</h2>
 
+<p align="center"><a href="https://github.com/limxdynamics/awesome-limx/blob/main/README_cn.md"><img src="doc/awesome-limx-banner.png" width="760" alt="Awesome LimX — 大家用 LimX 机器人做了什么"></a></p>
+
 **[Awesome LimX：基于逐际动力机器人的论文、代码、数据集、比赛成绩和行业应用 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_cn.md)**
 
 按机型查找：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_cn.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_cn.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_cn.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_cn.md)
