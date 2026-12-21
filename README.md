@@ -67,8 +67,6 @@ Find work for your robot: [TRON1](https://github.com/limxdynamics/awesome-limx/b
 
 ## Open Source Projects
 
-**Find it by function.** Each robot gets one small table: rows are what you want to do (the same wording as Quick Start), columns are the robot variants. Click any cell to open the repository.
-
 ### TRON2
 
 Full-size humanoid — sole-foot, wheel-foot, combined and dual-arm variants.
