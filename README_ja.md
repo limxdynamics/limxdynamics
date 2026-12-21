@@ -53,7 +53,7 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 
 <h2 align="center" id="クイックスタート">クイックスタート</h2>
 
-<p align="center"><b>ブラウザですぐ試せます — インストールもロボットも不要。</b>下のリンクから各ロボットのオンライン体験を開けます。</p>
+**ブラウザですぐ試せます — インストールもロボットも不要。** 下のリンクから各ロボットのオンライン体験を開けます。
 
 <table align="center">
 <tr>
@@ -76,7 +76,7 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 </tr>
 </table>
 
-<p align="center"><b>ローカルで動かす：</b> <a href="doc/quickstart_ja.md">10 分ガイド：学習済みポリシーをシミュレーションで動かす →</a></p>
+**ローカルで動かす：** [10 分ガイド：学習済みポリシーをシミュレーションで動かす →](doc/quickstart_ja.md)
 
 <h2 align="center" id="limx-を使った成果">LimX を使った成果</h2>
 

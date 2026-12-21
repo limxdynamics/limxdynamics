@@ -53,7 +53,7 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 <h2 align="center" id="quick-start">Quick Start</h2>
 
-<p align="center"><b>Try it in your browser — no install and no robot needed.</b> Four browser demos below; open a link to start.</p>
+**Try it in your browser — no install and no robot needed.** Four browser demos below; open a link to start.
 
 <table align="center">
 <tr>
@@ -76,7 +76,7 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 </tr>
 </table>
 
-<p align="center"><b>Run it locally:</b> <a href="doc/quickstart.md">10-minute guide: run a trained policy in simulation →</a></p>
+**Run it locally:** [10-minute guide: run a trained policy in simulation →](doc/quickstart.md)
 
 <h2 align="center" id="built-with-limx">Built with LimX</h2>
 
