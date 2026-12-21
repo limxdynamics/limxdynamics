@@ -67,351 +67,84 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 
 ## 开源项目
 
-<p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91%E8%80%85%E7%BE%A4-%E6%89%AB%E7%A0%81%E5%8A%A0%E5%85%A5%20%C2%B7%20%E8%A6%86%E7%9B%96%E5%85%A8%E9%83%A8%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信开发者社区"></a></p>
-<p align="center"><sub>合作采购请联系 <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
+**按功能找。** 每个机型一张小表：行是你想做的事（与《快速上手》的“我想……”一致），列是该机型的形态。点击单元格即可打开仓库。
 
-<table class="table table-striped table-bordered table-vcenter"/>
-    <tbody>
-    <tr><th>平台</th><th>类型</th><th> 项目 </th> <th>描述</th> <th>Stars</th> </tr>
-    <!-- 空的占位行用于让跨行分类单元格保持默认的白色条纹。 -->
-    <tr></tr>
-    <tr>
-        <td rowspan="3" class="font-weight-bold">生态</td>
-        <td align="center" >主页</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/limxdynamics"> limxdynamics </a></td>
-        <td> 逐际动力开源主页：汇总全部官方项目，附十分钟上手指南和自动更新的 star / fork 增长曲线。 </td>
-        <td><a href="https://github.com/limxdynamics/limxdynamics"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__limxdynamics.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >精选列表</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/awesome-limx"> awesome-limx </a></td>
-        <td> 基于逐际动力机器人和 LimX SDK 的公开成果精选：论文、开源代码、数据集、比赛成绩和行业应用，每个机型都有单独页面。 </td>
-        <td><a href="https://github.com/limxdynamics/awesome-limx"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__awesome-limx.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >月报</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/embodied-ai-insights"> embodied-ai-insights </a></td>
-        <td> 基于 GitHub 公开数据的具身智能开源生态观察——逐月追踪各家机器人企业的 star 增长、新仓发布与社区活跃度，输出月报与专题分析。 </td>
-        <td><a href="https://github.com/limxdynamics/embodied-ai-insights"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__embodied-ai-insights.json"/></a></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="14" class="font-weight-bold">TRON2</td>
-        <td align="center" >描述</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2-robot-description"> tron2-robot-description </a></td>
-        <td> TRON2 各型号的机器人模型文件，包括 URDF/xacro、MuJoCo XML、网格（mesh）以及可选的 USD 资源，用于仿真、可视化与下游工具。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2-robot-description"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2-robot-description.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_gazebo_ros"> tron2_gazebo_ros </a></td>
-        <td> 面向 TRON2 机器人的 ROS Noetic 与 Gazebo 仿真工作区，支持控制器集成、Sim-to-Real 验证与部署流程。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_gazebo_ros"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_gazebo_ros.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_mujoco_sim"> tron2_mujoco_sim </a></td>
-        <td> 面向 TRON2 机器人的 <a href="https://mujoco.org"> MuJoCo </a> 仿真工具，支持 SF/WF 机型，并通过 LimX SDK 完成控制器部署。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_mujoco_sim"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_mujoco_sim.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >训练</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_rl_lab"> tron2_rl_lab </a></td>
-        <td> 基于 <a href="https://isaac-sim.github.io/IsaacLab/"> Isaac Lab </a> 的 TRON2 强化学习训练栈，支持 SF/WF（脚式/轮式）变体。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_rl_lab"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_rl_lab.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >训练</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/TRON2_YG_LAB"> TRON2_YG_LAB </a></td>
-        <td> 面向 TRON2 的 Isaac Lab 强化学习训练栈，支持 6 自由度机械臂与夹爪变体，用于运动策略训练与演示。 </td>
-        <td><a href="https://github.com/limxdynamics/TRON2_YG_LAB"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__TRON2_YG_LAB.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_rl_deploy_python"> tron2_rl_deploy_python </a></td>
-        <td> 面向 TRON2 的 Python 强化学习部署演示，可运行 ONNX 策略，并支持 MuJoCo 仿真与真机部署。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_rl_deploy_python"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_rl_deploy_python.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_rl_deploy_ros"> tron2_rl_deploy_ros </a></td>
-        <td> 面向 TRON2 的 ROS Noetic 强化学习部署工作区，包含仿真与真机所需的硬件、控制器与 ONNX 运行时软件包。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_rl_deploy_ros"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_rl_deploy_ros.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_env"> tron2_env </a></td>
-        <td> 面向 OpenPI 部署的公开 TRON2 运行时软件包，提供 WebSocket 机器人通信、动作执行、观测采集以及真机操作所需的 RTC 工具。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_env"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_env.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_openpi"> tron2_openpi </a></td>
-        <td> 基于 OpenPI 衍生的 TRON2 部署版，新增 TRON2 策略变换、部署配置模板、pi0/pi0.5 策略服务与真机客户端示例。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_openpi"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_openpi.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >操作</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_manipulation_controller"> tron2_manipulation_controller </a></td>
-        <td> TRON2 双臂机器人的本地仿真与 SDK 验证工作区：在一台机器上拉起 <a href="https://mujoco.org"> MuJoCo </a> 电机级仿真器、控制器运行包与 WebSocket SDK，并支持 VLA 轨迹回放与限位校验。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_manipulation_controller"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_manipulation_controller.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >操作</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2_visual_grasp"> tron2_visual_grasp </a></td>
-        <td> 面向 TRON2 机器人的视觉引导移动抓取演示：用纯 OpenCV 找到网球，自行驶近、下蹲，并用腕部 RealSense D405 完成抓取，全程运行在 CPU 上，无需 GPU 与神经网络。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2_visual_grasp"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2_visual_grasp.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >导航</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2-navigation-ros2"> tron2-navigation-ros2 </a></td>
-        <td> 面向 TRON2 的 ROS 2 Humble 导航集成，包含生产级 SCAN-Planner 子集、RoboSense 激光雷达驱动与安全/部署工具；GPL 组件位于配套仓库中。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2-navigation-ros2"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2-navigation-ros2.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >导航</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2-navigation-pct-gpl"> tron2-navigation-pct-gpl </a></td>
-        <td> tron2-navigation-ros2 的 PCT 规划器源码（GPL-2.0-or-later）。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2-navigation-pct-gpl"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2-navigation-pct-gpl.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >导航</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron2-navigation-fastlio-gpl"> tron2-navigation-fastlio-gpl </a></td>
-        <td> tron2-navigation-ros2 的 FAST-LIO ROS 2 源码（GPL-2.0-only）。 </td>
-        <td><a href="https://github.com/limxdynamics/tron2-navigation-fastlio-gpl"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron2-navigation-fastlio-gpl.json"/></a></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="7" class="font-weight-bold">Oli</td>
-        <td align="center" >描述</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-description"> humanoid-description </a></td>
-        <td> 机器人模型文件，包括 URDF、USD 与 XML 模型文件，可用于仿真、训练等。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-description"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-description.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-mujoco-sim"> humanoid-mujoco-sim </a></td>
-        <td> 面向 Oli 机器人的 <a href="https://mujoco.org"> MuJoCo </a> 仿真工具，支持快速的 Sim-to-Real 验证与机器人算法部署。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-mujoco-sim"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-mujoco-sim.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >训练</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-rl-isaaclab"> humanoid-rl-isaaclab </a></td>
-        <td> 基于 <a href="https://isaac-sim.github.io/IsaacLab/"> Isaac Lab </a> 专为 Oli 人形机器人设计的强化学习训练框架，提供完整的仿真与训练工具，并支持 Sim-to-Real 运动部署。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-rl-isaaclab"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-rl-isaaclab.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-rl-deploy-python"> humanoid-rl-deploy-python </a></td>
-        <td> 基于 Python 的强化学习部署算法，简化在 Oli 机器人上部署已训练模型的过程。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-rl-deploy-python"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-rl-deploy-python.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-rl-deploy-cpp"> humanoid-rl-deploy-cpp </a></td>
-        <td> 轻量级 C++ 算法框架，在无需 ROS1/ROS2 时支持快速部署已训练模型。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-rl-deploy-cpp"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-rl-deploy-cpp.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-rl-deploy-ros2"> humanoid-rl-deploy-ros2 </a></td>
-        <td> 基于 <a href="https://www.ros.org">ROS2</a> 的强化学习部署框架，支持在 Oli 机器人上快速部署已训练模型。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-rl-deploy-ros2"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-rl-deploy-ros2.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/humanoid-rl-deploy-ros"> humanoid-rl-deploy-ros </a></td>
-        <td> 基于 <a href="https://www.ros.org">ROS1</a> 的强化学习部署框架，支持在 Oli 机器人上快速部署已训练模型。 </td>
-        <td><a href="https://github.com/limxdynamics/humanoid-rl-deploy-ros"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__humanoid-rl-deploy-ros.json"/></a></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="3" class="font-weight-bold">Luna</td>
-        <td align="center" >描述</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/luna-description"> luna-description </a></td>
-        <td> LimX Luna 人形机器人的模型文件 — URDF、MuJoCo MJCF 与 NVIDIA USD（含闭环并联版本），可用于仿真、可视化与下游工具。 </td>
-        <td><a href="https://github.com/limxdynamics/luna-description"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__luna-description.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >算法</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/luna-beyondmimic"> luna-beyondmimic </a></td>
-        <td> 基于 BeyondMimic 的全身动作学习框架，教会 LimX Luna 人形机器人跳舞 — 从人类舞蹈动作到可在 Isaac Lab 上部署的策略。 </td>
-        <td><a href="https://github.com/limxdynamics/luna-beyondmimic"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__luna-beyondmimic.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >算法</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/GMR"> GMR </a></td>
-        <td> LimX Dynamics 的 GMR（通用动作重定向）fork — 将人体动作（SMPL-X/BVH/Xsens/OptiTrack）实时重定向到 LimX 人形机器人（OLI EDU、Luna）及 17+ 种其他机器人，可在 CPU 上运行。 </td>
-        <td><a href="https://github.com/limxdynamics/GMR"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__GMR.json"/></a></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="12" class="font-weight-bold">TRON1</td>
-        <td align="center" >描述</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-robot-description"> tron1-robot-description </a></td>
-        <td> TRON1 各型号的机器人模型文件，包括 URDF/xacro、MuJoCo XML 与网格文件，适用于点足与轮腿机器人。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-robot-description"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-robot-description.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-gazebo-ros"> tron1-gazebo-ros </a></td>
-        <td> 基于 <a href="https://www.ros.org"> ROS1 </a> 的 TRON1 仿真工具，支持快速的 Sim-to-Real 验证与机器人算法部署。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-gazebo-ros"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-gazebo-ros.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-gazebo-ros2"> tron1-gazebo-ros2 </a></td>
-        <td> 基于 <a href="https://www.ros.org"> ROS2 </a> 的 TRON1 仿真工具，支持快速的 Sim-to-Real 验证与机器人算法部署。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-gazebo-ros2"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-gazebo-ros2.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-mujoco-sim"> tron1-mujoco-sim </a></td>
-        <td> 基于 <a href="https://mujoco.org"> MuJoCo </a> 的 TRON1 仿真工具，支持快速的 Sim-to-Real 验证与机器人算法部署。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-mujoco-sim"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-mujoco-sim.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >训练</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-rl-isaaclab"> tron1-rl-isaaclab </a></td>
-        <td> 基于 <a href="https://isaac-sim.github.io/IsaacLab/"> Isaac Lab </a> 专为 TRON1 设计的强化学习训练框架，提供完整的仿真与训练工具，并支持在多种环境中进行强化学习。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-rl-isaaclab"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-rl-isaaclab.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >训练</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-rl-isaacgym"> tron1-rl-isaacgym </a></td>
-        <td> 基于 <a href="https://developer.nvidia.com/isaac-gym"> Isaac Gym </a> 专为 TRON1 设计的强化学习训练框架，提供完整的仿真与训练工具，并支持在多种环境中进行强化学习。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-rl-isaacgym"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-rl-isaacgym.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-rl-deploy-ros"> tron1-rl-deploy-ros </a></td>
-        <td> 基于 <a href="https://www.ros.org"> ROS1 </a> 的强化学习部署框架，帮助您快速部署训练好的模型。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-rl-deploy-ros"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-rl-deploy-ros.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-rl-deploy-ros2"> tron1-rl-deploy-ros2 </a></td>
-        <td> 基于 <a href="https://www.ros.org"> ROS2 </a> 的强化学习部署框架，帮助您快速部署训练好的模型。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-rl-deploy-ros2"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-rl-deploy-ros2.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-rl-deploy-python"> tron1-rl-deploy-python </a></td>
-        <td> 基于 Python 的强化学习部署算法，帮助您简化训练模型的部署流程。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-rl-deploy-python"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-rl-deploy-python.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >部署</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-rl-deploy-arm"> tron1-rl-deploy-arm </a></td>
-        <td> 基于 ONNX runtime 的 TRON1 机械臂控制器强化学习部署框架。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-rl-deploy-arm"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-rl-deploy-arm.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >导航</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-ss"> tron1-ss </a></td>
-        <td> 基于 ROS Noetic 的 TRON1 SLAM 与自主导航栈，支持激光雷达建图、定位与路径规划。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-ss"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-ss.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >智能体</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/tron1-agent"> tron1-agent </a></td>
-        <td> 面向 Tron 机器人的实时语音交互智能体，具备基于 LLM 的对话、语音识别（FunASR）、TTS、工具调用与任务管理能力。 </td>
-        <td><a href="https://github.com/limxdynamics/tron1-agent"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__tron1-agent.json"/></a></td>
-    </tr>
-    <tr>
-        <td rowspan="5" class="font-weight-bold">VLA</td>
-        <td align="center" >数据</td>
-        <td align="center" ><a href="https://github.com/FluxVLA/FluxMimir"> FluxMimir </a></td>
-        <td> 离线数据工具链 — 把原始机器人录制数据转成带版本的规范化数据集，含格式转换、第一视角到机器人视角的视觉合成与自动标注。 </td>
-        <td><a href="https://github.com/FluxVLA/FluxMimir"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2FFluxVLA__FluxMimir.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >算法</td>
-        <td align="center" ><a href="https://github.com/FluxVLA/FluxVLA"> FluxVLA </a></td>
-        <td> 面向具身智能的一体化 VLA 工程平台 — 从数据采集到真机部署。 </td>
-        <td><a href="https://github.com/FluxVLA/FluxVLA"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2FFluxVLA__FluxVLA.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >算法</td>
-        <td align="center" ><a href="https://github.com/FluxVLA/FluxDAgger"> FluxDAgger </a></td>
-        <td> 面向双臂操作的模型解耦 DAgger 流水线 — 通过人在回路进行数据采集，兼容任意 VLA 与奖励模型。 </td>
-        <td><a href="https://github.com/FluxVLA/FluxDAgger"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2FFluxVLA__FluxDAgger.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >仿真</td>
-        <td align="center" ><a href="https://github.com/FluxVLA/FluxBisim"> FluxBisim </a></td>
-        <td> 基于 IsaacSim 的 FluxVLA 双臂操作仿真平台。 </td>
-        <td><a href="https://github.com/FluxVLA/FluxBisim"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2FFluxVLA__FluxBisim.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >评测</td>
-        <td align="center" ><a href="https://github.com/FluxVLA/FluxThemis"> FluxThemis </a></td>
-        <td> VLA 策略的统一评测框架 — 同一份模型接口下仿真与真机共用一套评测流程，支持断点续跑与评测留档。 </td>
-        <td><a href="https://github.com/FluxVLA/FluxThemis"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2FFluxVLA__FluxThemis.json"/></a></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="7" class="font-weight-bold">SDK &amp; 工具</td>
-        <td align="center" >SDK</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/limxsdk-lowlevel"> limxsdk-lowlevel </a></td>
-        <td> 用于直接与机器人通信（电机、传感器、实时控制）的低层 SDK，供上述仿真与部署仓库使用。 </td>
-        <td><a href="https://github.com/limxdynamics/limxsdk-lowlevel"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__limxsdk-lowlevel.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >可视化</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/robot-visualization"> robot-visualization </a></td>
-        <td> 通过 RViz/PlotJuggler 实时可视化机器人关节状态、IMU、力传感器与运动轨迹。 </td>
-        <td><a href="https://github.com/limxdynamics/robot-visualization"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__robot-visualization.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >通信桥</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/ros1-bridger"> ros1-bridger </a></td>
-        <td> ROS1 通信桥（x86_64 与 aarch64，Noetic），用于将开发机接入 LimX 机器人网络。 </td>
-        <td><a href="https://github.com/limxdynamics/ros1-bridger"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__ros1-bridger.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >通信桥</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/ros2-bridger"> ros2-bridger </a></td>
-        <td> ROS2 通信桥（x86_64 与 aarch64，Foxy/Humble/Jazzy/Lyrical），用于将开发机接入 LimX 机器人网络。 </td>
-        <td><a href="https://github.com/limxdynamics/ros2-bridger"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__ros2-bridger.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >工具</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/robot-joystick"> robot-joystick </a></td>
-        <td> 面向仿真与真机手动控制的跨平台虚拟摇杆。 </td>
-        <td><a href="https://github.com/limxdynamics/robot-joystick"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__robot-joystick.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >CLI</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/limx-cli"> limx-cli </a></td>
-        <td> 面向 LimX 机器人的 CLI 工具与 Scratch 可视化编程桥，支持 JSON 输出以对接 AI 智能体。 </td>
-        <td><a href="https://github.com/limxdynamics/limx-cli"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__limx-cli.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >CLI</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/gradmotion-cli"> gradmotion-cli </a></td>
-        <td> 面向 LimX 机器人的 GradMotion 全身运动生成 CLI 工具，支持对接 AI 智能体。 </td>
-        <td><a href="https://github.com/limxdynamics/gradmotion-cli"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__gradmotion-cli.json"/></a></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="3" class="font-weight-bold">TronCamp</td>
-        <td align="center" >活动</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/troncamp-mani"> troncamp-mani </a></td>
-        <td> TronCamp ACT 4 任务参赛包 — 自包含软件包（Tron2 双臂 / RoboTwin / 单卡 ACT），包含环境搭建、入门示例与评分脚本，覆盖由易到难的四个操作任务。 </td>
-        <td><a href="https://github.com/limxdynamics/troncamp-mani"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__troncamp-mani.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >网页</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/troncamp-web-mani"> troncamp-web-mani </a></td>
-        <td> TronCamp 黑客松公开站点，提供任务说明、T1–T4 自主度阶梯、过程评估与匿名积分榜。 </td>
-        <td><a href="https://github.com/limxdynamics/troncamp-web-mani"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__troncamp-web-mani.json"/></a></td>
-    </tr>
-    <tr>
-        <td align="center" >网页</td>
-        <td align="center" ><a href="https://github.com/limxdynamics/troncamp-web-locomotion"> troncamp-web-locomotion </a></td>
-        <td> TronCamp 运动（locomotion）赛道的网页配套站点，面向 TRON2 机器人。 </td>
-        <td><a href="https://github.com/limxdynamics/troncamp-web-locomotion"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flimxdynamics%2Flimxdynamics%2Fmain%2Fbadges%2Frepos%2Flimxdynamics__troncamp-web-locomotion.json"/></a></td>
-    </tr>
-    </tbody>
-</table>
+### TRON2
+
+全尺寸人形，模块化：足底/轮足双足、双臂，以及 DASF 人形组合形态；分 TRON2A 和 TRON2B。
+
+| 我想… | 足底 / 轮足 / DASF | 6 自由度机械臂 + 夹爪 | 双臂 |
+|---|---|---|---|
+| **获取机器人模型** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 同左 | 同左 |
+| **在仿真里跑起来** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros)（ROS Noetic） | — | [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（MuJoCo 电机级仿真） |
+| **训练自己的运动策略** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab)（Isaac Lab） | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB)（Isaac Lab） | — |
+| **部署 RL 策略** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python)（ONNX）· [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros)（ROS Noetic） | — | — |
+| **做操作 / VLA** | — | — | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) + [tron2_env](https://github.com/limxdynamics/tron2_env)（真机运行 pi0/pi0.5）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（双臂仿真 + SDK，支持 VLA 轨迹回放） |
+| **看视觉抓取 demo 跑起来** | — | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（网球抓取，纯 OpenCV、纯 CPU） |
+| **自主导航** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
+
+### TRON1
+
+双足机器人，有点足、足底、轮足三种形态。
+
+| 我想… | TRON1 |
+|---|---|
+| **获取机器人模型** | [tron1-robot-description](https://github.com/limxdynamics/tron1-robot-description) |
+| **在仿真里跑起来** | [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) · [tron1-gazebo-ros](https://github.com/limxdynamics/tron1-gazebo-ros)（ROS 1）· [tron1-gazebo-ros2](https://github.com/limxdynamics/tron1-gazebo-ros2)（ROS 2） |
+| **训练自己的运动策略** | [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab)（Isaac Lab）· [tron1-rl-isaacgym](https://github.com/limxdynamics/tron1-rl-isaacgym)（Isaac Gym） |
+| **部署 RL 策略** | [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) · [tron1-rl-deploy-ros](https://github.com/limxdynamics/tron1-rl-deploy-ros)（ROS 1）· [tron1-rl-deploy-ros2](https://github.com/limxdynamics/tron1-rl-deploy-ros2)（ROS 2）· [tron1-rl-deploy-arm](https://github.com/limxdynamics/tron1-rl-deploy-arm)（带机械臂） |
+| **建图、定位、导航** | [tron1-ss](https://github.com/limxdynamics/tron1-ss)（激光 SLAM 与路径规划） |
+| **和机器人对话** | [tron1-agent](https://github.com/limxdynamics/tron1-agent)（语音指令、大模型对话、TTS） |
+
+### Oli（HU_D04）
+
+全尺寸人形机器人，31 个关节。
+
+| 我想… | Oli |
+|---|---|
+| **获取机器人模型** | [humanoid-description](https://github.com/limxdynamics/humanoid-description)（URDF、MuJoCo MJCF、USD） |
+| **在仿真里跑起来** | [humanoid-mujoco-sim](https://github.com/limxdynamics/humanoid-mujoco-sim) |
+| **训练自己的运动策略** | [humanoid-rl-isaaclab](https://github.com/limxdynamics/humanoid-rl-isaaclab)（Isaac Lab） |
+| **部署 RL 策略** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp)（纯 C++）· [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros)（ROS 1）· [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2)（ROS 2） |
+| **把人体动作重定向到机器人** | [GMR](https://github.com/limxdynamics/GMR) |
+
+### Luna（HU_L04）
+
+人形机器人，27 个关节，可做跳舞等全身动作。
+
+| 我想… | Luna |
+|---|---|
+| **获取机器人模型** | [luna-description](https://github.com/limxdynamics/luna-description)（URDF、MuJoCo MJCF、NVIDIA USD） |
+| **把人体动作重定向到机器人** | [GMR](https://github.com/limxdynamics/GMR) |
+| **教它学一段动作** | [luna-beyondmimic](https://github.com/limxdynamics/luna-beyondmimic)（BeyondMimic，Isaac Lab） |
+
+### 所有机型通用
+
+| 我想… | 从这里开始 |
+|---|---|
+| **写自己的控制器** | [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)（C++ 和 Python 示例） |
+| **跨机器桥接 ROS** | [ros1-bridger](https://github.com/limxdynamics/ros1-bridger)（Noetic）· [ros2-bridger](https://github.com/limxdynamics/ros2-bridger)（Foxy / Humble / Jazzy / Lyrical） |
+| **可视化机器人状态** | [robot-visualization](https://github.com/limxdynamics/robot-visualization)（RViz、PlotJuggler） |
+| **手动遥控** | [robot-joystick](https://github.com/limxdynamics/robot-joystick)（虚拟手柄） |
+| **命令行 / AI Agent 操控** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch，JSON 输出）· [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（GradMotion 动作生成） |
+
+### VLA 框架（FluxVLA）
+
+面向操作任务的 VLA 技术栈，配合 TRON2 使用。
+
+| 我想… | 仓库 |
+|---|---|
+| **采集并管理数据** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（离线管线、自动标注） |
+| **训练 VLA 策略** | [FluxVLA](https://github.com/FluxVLA/FluxVLA)（一体化平台） |
+| **从人工纠错中学习** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger)（人在回路、双臂） |
+| **双臂操作仿真** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（IsaacSim） |
+| **评测策略** | [FluxThemis](https://github.com/FluxVLA/FluxThemis)（仿真与真机统一评测） |
+
+### 生态与社区
+
+| | 项目 |
+|---|---|
+| **开源主页** | [limxdynamics](https://github.com/limxdynamics/limxdynamics) |
+| **看看别人用 LimX 做了什么** | [awesome-limx](https://github.com/limxdynamics/awesome-limx)（每个机型一页） |
+| **关注行业动态** | [embodied-ai-insights](https://github.com/limxdynamics/embodied-ai-insights)（月度报告） |
+| **黑客松 / 比赛** | [troncamp-mani](https://github.com/limxdynamics/troncamp-mani) · [troncamp-web-mani](https://github.com/limxdynamics/troncamp-web-mani) · [troncamp-web-locomotion](https://github.com/limxdynamics/troncamp-web-locomotion) |

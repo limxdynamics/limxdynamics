@@ -384,29 +384,11 @@ def main():
             stars += st
             forks += fo
             ok += 1
-            # Per-repo star badge targeting the README table. README shows
-            # these via static badges/repos/*.json so shields.io only has to
-            # serve a cached JSON (no GitHub API call per request -> no
-            # random "invalid" from rate limiting).
-            owner_r = r.split("/", 1)
-            os.makedirs("badges/repos", exist_ok=True)
-            # Same color as the previous shields /github/stars badge (uniform #007ec6).
-            per_color = "#007ec6"
-            with open("badges/repos/%s__%s.json" % (owner_r[0], owner_r[1]),
-                      "w", encoding="utf-8") as f:
-                json.dump({
-                    "schemaVersion": 1,
-                    "label": "Stars",
-                    "message": str(st),
-                    "color": per_color,
-                    "style": "flat-square",
-                    "namedLogo": "github",
-                }, f)
         except Exception as e:  # noqa: BLE001
             errors.append("%s: %s" % (r, e))
             continue
 
-        # Rebuild this repo's star history (best-effort; badge above is authoritative).
+        # Rebuild this repo's star history (best-effort; the aggregate badge is authoritative).
         try:
             ats = fetch_stargazers(r)
             got = 0
