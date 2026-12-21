@@ -96,7 +96,7 @@ Point-foot, sole-foot and wheel-foot variants.
 
 ### Oli
 
-Full-size humanoid, 31 joints.
+Full-size humanoid — 31-DoF base; up to 53 joints with a dexterous hand.
 
 | What you want to do | Oli |
 |---|---|
