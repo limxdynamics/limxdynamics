@@ -55,14 +55,26 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 <p align="center"><sub><b>Try it in your browser — no install and no robot needed.</b> Four browser demos below; open a link to start.</sub></p>
 
-<p align="center">
-  <img src="doc/quickstart-cards/tron1.en.png" width="220" alt="TRON1 Teleop — switch between point-foot, sole-foot and wheel-foot forms; walk and turn with the keyboard.">
-  <img src="doc/quickstart-cards/tron2.en.png" width="220" alt="TRON2 Teleop — switch between sole-foot, wheel-foot and dual-arm forms; move with the keyboard.">
-  <img src="doc/quickstart-cards/oli.en.png" width="220" alt="Oli Teleop — full-size humanoid: walk with the keyboard, and wave hello at the press of a button.">
-  <img src="doc/quickstart-cards/luna.en.png" width="220" alt="Luna Viewer — view Luna in 3D, play a dance, or drag each joint yourself.">
-</p>
-
-**Open in your browser:** [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)
+<table align="center">
+<tr>
+<td align="center">
+<img src="doc/quickstart-cards/tron1.en.png" width="220" alt="TRON1 Teleop — switch between point-foot, sole-foot and wheel-foot forms; walk and turn with the keyboard."><br>
+<a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><b>TRON1 Teleop</b></a>
+</td>
+<td align="center">
+<img src="doc/quickstart-cards/tron2.en.png" width="220" alt="TRON2 Teleop — switch between sole-foot, wheel-foot and dual-arm forms; move with the keyboard."><br>
+<a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><b>TRON2 Teleop</b></a>
+</td>
+<td align="center">
+<img src="doc/quickstart-cards/oli.en.png" width="220" alt="Oli Teleop — full-size humanoid: walk with the keyboard, and wave hello at the press of a button."><br>
+<a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><b>Oli Teleop</b></a>
+</td>
+<td align="center">
+<img src="doc/quickstart-cards/luna.en.png" width="220" alt="Luna Viewer — view Luna in 3D, play a dance, or drag each joint yourself."><br>
+<a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><b>Luna Viewer</b></a>
+</td>
+</tr>
+</table>
 
 **Run it locally:** [10-minute guide: run a trained policy in simulation →](doc/quickstart.md)
 

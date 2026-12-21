@@ -55,14 +55,26 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 
 <p align="center"><sub><b>ブラウザですぐ試せます — インストールもロボットも不要。</b>下のリンクから各ロボットのオンライン体験を開けます。</sub></p>
 
-<p align="center">
-  <img src="doc/quickstart-cards/tron1.ja.png" width="220" alt="TRON1 Teleop — ポイントフット、ソールフット、ホイールフットを切り替え。キーボードで歩行と旋回。">
-  <img src="doc/quickstart-cards/tron2.ja.png" width="220" alt="TRON2 Teleop — ソールフット、ホイールフット、双腕を切り替え。キーボードで移動。">
-  <img src="doc/quickstart-cards/oli.ja.png" width="220" alt="Oli Teleop — フルサイズのヒューマノイド。キーボードで歩き、ボタンひとつで手を振ります。">
-  <img src="doc/quickstart-cards/luna.ja.png" width="220" alt="Luna Viewer — Luna を 3D で見る、ダンスを再生、各関節をドラッグして動かせます。">
-</p>
-
-**ブラウザで開く：** [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)
+<table align="center">
+<tr>
+<td align="center">
+<img src="doc/quickstart-cards/tron1.ja.png" width="220" alt="TRON1 Teleop — ポイントフット、ソールフット、ホイールフットを切り替え。キーボードで歩行と旋回。"><br>
+<a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><b>TRON1 Teleop</b></a>
+</td>
+<td align="center">
+<img src="doc/quickstart-cards/tron2.ja.png" width="220" alt="TRON2 Teleop — ソールフット、ホイールフット、双腕を切り替え。キーボードで移動。"><br>
+<a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><b>TRON2 Teleop</b></a>
+</td>
+<td align="center">
+<img src="doc/quickstart-cards/oli.ja.png" width="220" alt="Oli Teleop — フルサイズのヒューマノイド。キーボードで歩き、ボタンひとつで手を振ります。"><br>
+<a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><b>Oli Teleop</b></a>
+</td>
+<td align="center">
+<img src="doc/quickstart-cards/luna.ja.png" width="220" alt="Luna Viewer — Luna を 3D で見る、ダンスを再生、各関節をドラッグして動かせます。"><br>
+<a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><b>Luna Viewer</b></a>
+</td>
+</tr>
+</table>
 
 **ローカルで動かす：** [10 分ガイド：学習済みポリシーをシミュレーションで動かす →](doc/quickstart_ja.md)
 
