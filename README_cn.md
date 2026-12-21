@@ -69,17 +69,17 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 
 ### TRON2
 
-全尺寸人形，模块化：足底/轮足双足、双臂，以及 DASF 人形组合形态；分 TRON2A 和 TRON2B。
+模块化机器人：足底或轮足双足、双臂，以及 DASF 人形组合形态；分 TRON2A 和 TRON2B。
 
-| 我想… | 足底 / 轮足 / DASF | 6 自由度机械臂 + 夹爪 | 双臂 |
+| 我想… | SF / WF 双足 · DASF 人形 | 6 自由度机械臂 + 夹爪（YG） | 双臂（DA / DACH） |
 |---|---|---|---|
-| **获取机器人模型** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 同左 | 同左 |
-| **在仿真里跑起来** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros)（ROS Noetic） | — | [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（MuJoCo 电机级仿真） |
-| **训练自己的运动策略** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab)（Isaac Lab） | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB)（Isaac Lab） | — |
-| **部署 RL 策略** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python)（ONNX）· [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros)（ROS Noetic） | — | — |
+| **获取机器人模型** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 同仓库（全部构型） | 同仓库（全部构型） |
+| **在仿真里跑起来** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim)（SF / WF / DASF）· [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros)（ROS Noetic；仅 SF / WF） | — | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim)（DA / DACH）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（DACH_TRON2A；MuJoCo） |
+| **训练自己的运动策略** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab)（Isaac Lab；TRON2A SF / WF / DASF） | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB)（Isaac Lab；TRON2A，机械臂与夹爪锁定为负载，仅训练行走策略） | — |
+| **部署 RL 策略** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python)（ONNX；TRON2A SF / WF / DASF）· [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros)（ROS Noetic；仅 TRON2A SF / WF） | — | — |
 | **做操作 / VLA** | — | — | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) + [tron2_env](https://github.com/limxdynamics/tron2_env)（真机运行 pi0/pi0.5）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（双臂仿真 + SDK，支持 VLA 轨迹回放） |
-| **看视觉抓取 demo 跑起来** | — | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（网球抓取，纯 OpenCV、纯 CPU） |
-| **自主导航** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
+| **看视觉抓取 demo 跑起来** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（WFYG_TRON2A；OpenCV，纯 CPU） | — |
+| **自主导航** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble；TRON2 轮足构型）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
 ### TRON1
 
@@ -116,7 +116,9 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **把人体动作重定向到机器人** | [GMR](https://github.com/limxdynamics/GMR) |
 | **教它学一段动作** | [luna-beyondmimic](https://github.com/limxdynamics/luna-beyondmimic)（BeyondMimic，Isaac Lab） |
 
-### 所有机型通用
+### SDK 与工具
+
+共享工具和基础设施。
 
 | 我想… | 从这里开始 |
 |---|---|
@@ -124,7 +126,8 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **跨机器桥接 ROS** | [ros1-bridger](https://github.com/limxdynamics/ros1-bridger)（Noetic）· [ros2-bridger](https://github.com/limxdynamics/ros2-bridger)（Foxy / Humble / Jazzy / Lyrical） |
 | **可视化机器人状态** | [robot-visualization](https://github.com/limxdynamics/robot-visualization)（RViz、PlotJuggler） |
 | **手动遥控** | [robot-joystick](https://github.com/limxdynamics/robot-joystick)（虚拟手柄） |
-| **命令行 / AI Agent 操控** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch，JSON 输出）· [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（GradMotion 动作生成） |
+| **命令行 / AI Agent 操控** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch，JSON 输出） |
+| **管理 Flux 训练项目 / 任务** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（Flux CLI `gm`：创建、运行、监控训练任务，查看日志与检查点） |
 
 ### VLA 框架（FluxVLA）
 
@@ -132,7 +135,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 
 | 我想… | 仓库 |
 |---|---|
-| **采集并管理数据** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（离线管线、自动标注） |
+| **转换、标注并管理数据版本** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（离线管线、自动标注） |
 | **训练 VLA 策略** | [FluxVLA](https://github.com/FluxVLA/FluxVLA)（一体化平台） |
 | **从人工纠错中学习** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger)（人在回路、双臂） |
 | **双臂协同操作仿真、数据采集与评测** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（Isaac Sim 4.5.0：技能组合、自动数据采集、基准评测） |

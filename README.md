@@ -69,17 +69,17 @@ Find work for your robot: [TRON1](https://github.com/limxdynamics/awesome-limx/b
 
 ### TRON2
 
-Full-size humanoid — sole-foot, wheel-foot, combined and dual-arm variants.
+Modular robot — sole-foot or wheel-foot biped, dual-arm, or the DASF humanoid composite; TRON2A and TRON2B.
 
-| What you want to do | Sole-foot / wheel-foot / DASF | 6-DoF arm + gripper | Dual arm |
+| What you want to do | SF / WF biped · DASF humanoid | 6-DoF arm + gripper (YG) | Dual arm (DA / DACH) |
 |---|---|---|---|
-| **Get the robot models** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | same model | same model |
-| **Simulate it** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros) (ROS Noetic) | — | [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller) (MuJoCo, motor-level) |
-| **Train my own policy** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) (Isaac Lab) | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB) (Isaac Lab) | — |
-| **Deploy RL policy** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python) (ONNX) · [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros) (ROS Noetic) | — | — |
+| **Get the robot models** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | same repo — all variants | same repo — all variants |
+| **Simulate it** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) (SF / WF / DASF) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros) (ROS Noetic; SF / WF only) | — | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) (DA / DACH) · [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller) (DACH_TRON2A; MuJoCo) |
+| **Train my own policy** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) (Isaac Lab; TRON2A SF / WF / DASF) | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB) (Isaac Lab; TRON2A — arm and gripper locked as payload, locomotion only) | — |
+| **Deploy RL policy** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python) (ONNX; TRON2A SF / WF / DASF) · [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros) (ROS Noetic; TRON2A SF / WF only) | — | — |
 | **Do manipulation / VLA** | — | — | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) + [tron2_env](https://github.com/limxdynamics/tron2_env) (pi0/pi0.5 on the real robot) · [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller) (sim + SDK, VLA replay) |
-| **Run a visual-grasp demo** | — | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp) (OpenCV, CPU-only) |
-| **Navigate autonomously** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2) (ROS 2 Humble) · [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
+| **Run a visual-grasp demo** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp) (WFYG_TRON2A; OpenCV, CPU-only) | — |
+| **Navigate autonomously** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2) (ROS 2 Humble; TRON2 wheeled-legged) · [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
 ### TRON1
 
@@ -100,7 +100,7 @@ Full-size humanoid, 31 joints.
 
 | What you want to do | Oli |
 |---|---|
-| **Get the robot models** | [humanoid-description](https://github.com/limxdynamics/humanoid-description) (URDF, USD, XML) |
+| **Get the robot models** | [humanoid-description](https://github.com/limxdynamics/humanoid-description) (URDF, MuJoCo MJCF, USD) |
 | **Simulate it** | [humanoid-mujoco-sim](https://github.com/limxdynamics/humanoid-mujoco-sim) |
 | **Train my own policy** | [humanoid-rl-isaaclab](https://github.com/limxdynamics/humanoid-rl-isaaclab) (Isaac Lab) |
 | **Deploy RL policy** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp) (plain C++) · [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros) (ROS 1) · [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2) (ROS 2) |
@@ -118,7 +118,7 @@ Humanoid, 27 joints — whole-body motion such as dancing.
 
 ### SDK & Tools
 
-For every robot.
+Shared tools and infrastructure.
 
 | What you want to do | Tool |
 |---|---|
@@ -126,7 +126,8 @@ For every robot.
 | **Bridge ROS across machines** | [ros1-bridger](https://github.com/limxdynamics/ros1-bridger) (Noetic) · [ros2-bridger](https://github.com/limxdynamics/ros2-bridger) (Foxy / Humble / Jazzy / Lyrical) |
 | **Visualize the robot** | [robot-visualization](https://github.com/limxdynamics/robot-visualization) (RViz, PlotJuggler) |
 | **Drive it by hand** | [robot-joystick](https://github.com/limxdynamics/robot-joystick) (virtual gamepad) |
-| **Command from a terminal / AI agent** | [limx-cli](https://github.com/limxdynamics/limx-cli) (CLI + Scratch, JSON output) · [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli) (GradMotion motion generation) |
+| **Command from a terminal / AI agent** | [limx-cli](https://github.com/limxdynamics/limx-cli) (CLI + Scratch, JSON output) |
+| **Manage Flux training projects / tasks** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli) (Flux CLI `gm`: create, run, monitor, logs and checkpoints) |
 
 ### VLA framework (FluxVLA)
 
@@ -134,7 +135,7 @@ One-stop VLA engineering platform for embodied intelligence — from data and tr
 
 | What you want to do | Repository |
 |---|---|
-| **Collect and version data** | [FluxMimir](https://github.com/FluxVLA/FluxMimir) (offline pipeline, auto-annotation) |
+| **Convert, annotate and version data** | [FluxMimir](https://github.com/FluxVLA/FluxMimir) (offline pipeline, auto-annotation) |
 | **Train a VLA policy** | [FluxVLA](https://github.com/FluxVLA/FluxVLA) (all-in-one platform) |
 | **Learn from human corrections** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger) (human-in-the-loop, dual-arm) |
 | **Simulate, collect data and benchmark dual-arm collaborative manipulation** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (Isaac Sim 4.5.0: skill composition, automatic data collection, benchmark evaluation) |

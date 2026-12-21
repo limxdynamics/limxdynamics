@@ -69,17 +69,17 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 
 ### TRON2
 
-フルサイズのヒューマノイド — ソールフット、ホイールフット、複合、双腕の各バリエーション。
+モジュール式ロボット — ソールフットまたはホイールフットの二足、双腕、DASF ヒューマノイド構成。TRON2A と TRON2B。
 
-| やりたいこと | ソールフット / ホイールフット / DASF | 6 自由度アーム + グリッパー | 双腕 |
+| やりたいこと | SF / WF 二足 · DASF ヒューマノイド | 6 自由度アーム + グリッパー（YG） | 双腕（DA / DACH） |
 |---|---|---|---|
-| **ロボットモデルを入手する** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 同左 | 同左 |
-| **シミュレーションで動かす** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros)（ROS Noetic） | — | [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（MuJoCo、モーターレベル） |
-| **自分のポリシーを学習する** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab)（Isaac Lab） | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB)（Isaac Lab） | — |
-| **RL ポリシーをデプロイする** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python)（ONNX）· [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros)（ROS Noetic） | — | — |
+| **ロボットモデルを入手する** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 同じリポジトリ（全バリエーション） | 同じリポジトリ（全バリエーション） |
+| **シミュレーションで動かす** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim)（SF / WF / DASF）· [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros)（ROS Noetic；SF / WF のみ） | — | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim)（DA / DACH）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（DACH_TRON2A；MuJoCo） |
+| **自分のポリシーを学習する** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab)（Isaac Lab；TRON2A SF / WF / DASF） | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB)（Isaac Lab；TRON2A、アームとグリッパーを固定ペイロードとし、歩行ポリシーのみ学習） | — |
+| **RL ポリシーをデプロイする** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python)（ONNX；TRON2A SF / WF / DASF）· [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros)（ROS Noetic；TRON2A SF / WF のみ） | — | — |
 | **マニピュレーション / VLA** | — | — | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) + [tron2_env](https://github.com/limxdynamics/tron2_env)（実機で pi0/pi0.5）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（シミュレーション + SDK、VLA 再生） |
-| **視覚による把持デモを動かす** | — | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（OpenCV、CPU のみ） |
-| **自律ナビゲーション** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
+| **視覚による把持デモを動かす** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（WFYG_TRON2A；OpenCV、CPU のみ） | — |
+| **自律ナビゲーション** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble；TRON2 ホイールフット）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
 ### TRON1
 
@@ -100,7 +100,7 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 
 | やりたいこと | Oli |
 |---|---|
-| **ロボットモデルを入手する** | [humanoid-description](https://github.com/limxdynamics/humanoid-description)（URDF、USD、XML） |
+| **ロボットモデルを入手する** | [humanoid-description](https://github.com/limxdynamics/humanoid-description)（URDF、MuJoCo MJCF、USD） |
 | **シミュレーションで動かす** | [humanoid-mujoco-sim](https://github.com/limxdynamics/humanoid-mujoco-sim) |
 | **自分のポリシーを学習する** | [humanoid-rl-isaaclab](https://github.com/limxdynamics/humanoid-rl-isaaclab)（Isaac Lab） |
 | **RL ポリシーをデプロイする** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp)（純粋な C++）· [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros)（ROS 1）· [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2)（ROS 2） |
@@ -118,7 +118,7 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 
 ### SDK とツール
 
-すべてのロボット共通。
+共有ツールとインフラ。
 
 | やりたいこと | ツール |
 |---|---|
@@ -126,7 +126,8 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 | **複数のマシン間で ROS をつなぐ** | [ros1-bridger](https://github.com/limxdynamics/ros1-bridger)（Noetic）· [ros2-bridger](https://github.com/limxdynamics/ros2-bridger)（Foxy / Humble / Jazzy / Lyrical） |
 | **ロボットを可視化する** | [robot-visualization](https://github.com/limxdynamics/robot-visualization)（RViz、PlotJuggler） |
 | **手動で操作する** | [robot-joystick](https://github.com/limxdynamics/robot-joystick)（仮想ゲームパッド） |
-| **ターミナル / AI エージェントから操作する** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch、JSON 出力）· [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（GradMotion の動作生成） |
+| **ターミナル / AI エージェントから操作する** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch、JSON 出力） |
+| **Flux の学習プロジェクト / タスクを管理する** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（Flux CLI `gm`：プロジェクト・学習タスクの作成、実行、ログ、チェックポイント） |
 
 ### VLA フレームワーク（FluxVLA）
 
@@ -134,7 +135,7 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 
 | やりたいこと | リポジトリ |
 |---|---|
-| **データを収集・バージョン管理する** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（オフラインパイプライン、自動アノテーション） |
+| **データを変換・アノテーション・バージョン管理する** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（オフラインパイプライン、自動アノテーション） |
 | **VLA ポリシーを学習する** | [FluxVLA](https://github.com/FluxVLA/FluxVLA)（オールインワン プラットフォーム） |
 | **人の修正から学習する** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger)（人間参加型、双腕） |
 | **双腕協調マニピュレーションのシミュレーション・データ収集・評価** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（Isaac Sim 4.5.0：スキル組み合わせ、自動データ収集、ベンチマーク評価） |

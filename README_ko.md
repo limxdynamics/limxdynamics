@@ -69,17 +69,17 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 
 ### TRON2
 
-풀사이즈 휴머노이드 — 솔 풋, 휠 풋, 복합, 양팔 버전.
+모듈형 로봇 — 솔 풋 또는 휠 풋 이족, 양팔, DASF 휴머노이드 조합. TRON2A와 TRON2B.
 
-| 하고 싶은 일 | 솔 풋 / 휠 풋 / DASF | 6자유도 팔 + 그리퍼 | 양팔 |
+| 하고 싶은 일 | SF / WF 이족 · DASF 휴머노이드 | 6자유도 팔 + 그리퍼 (YG) | 양팔 (DA / DACH) |
 |---|---|---|---|
-| **로봇 모델 받기** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 동일 | 동일 |
-| **시뮬레이션에서 실행하기** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros) (ROS Noetic) | — | [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller) (MuJoCo, 모터 레벨) |
-| **내 정책 학습하기** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) (Isaac Lab) | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB) (Isaac Lab) | — |
-| **RL 정책 배포하기** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python) (ONNX) · [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros) (ROS Noetic) | — | — |
+| **로봇 모델 받기** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 같은 저장소 (모든 버전) | 같은 저장소 (모든 버전) |
+| **시뮬레이션에서 실행하기** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) (SF / WF / DASF) · [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros) (ROS Noetic; SF / WF만) | — | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim) (DA / DACH) · [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller) (DACH_TRON2A; MuJoCo) |
+| **내 정책 학습하기** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) (Isaac Lab; TRON2A SF / WF / DASF) | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB) (Isaac Lab; TRON2A, 팔과 그리퍼는 고정 페이로드이며 보행 정책만 학습) | — |
+| **RL 정책 배포하기** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python) (ONNX; TRON2A SF / WF / DASF) · [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros) (ROS Noetic; TRON2A SF / WF만) | — | — |
 | **매니퓰레이션 / VLA** | — | — | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) + [tron2_env](https://github.com/limxdynamics/tron2_env) (실제 로봇에서 pi0/pi0.5) · [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller) (시뮬레이션 + SDK, VLA 재생) |
-| **비전 파지 데모 실행하기** | — | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp) (OpenCV, CPU만 사용) |
-| **자율 내비게이션** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2) (ROS 2 Humble) · [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
+| **비전 파지 데모 실행하기** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp) (WFYG_TRON2A; OpenCV, CPU만 사용) | — |
+| **자율 내비게이션** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2) (ROS 2 Humble; TRON2 휠 풋) · [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
 
 ### TRON1
 
@@ -100,7 +100,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 
 | 하고 싶은 일 | Oli |
 |---|---|
-| **로봇 모델 받기** | [humanoid-description](https://github.com/limxdynamics/humanoid-description) (URDF, USD, XML) |
+| **로봇 모델 받기** | [humanoid-description](https://github.com/limxdynamics/humanoid-description) (URDF, MuJoCo MJCF, USD) |
 | **시뮬레이션에서 실행하기** | [humanoid-mujoco-sim](https://github.com/limxdynamics/humanoid-mujoco-sim) |
 | **내 정책 학습하기** | [humanoid-rl-isaaclab](https://github.com/limxdynamics/humanoid-rl-isaaclab) (Isaac Lab) |
 | **RL 정책 배포하기** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp) (순수 C++) · [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros) (ROS 1) · [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2) (ROS 2) |
@@ -118,7 +118,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 
 ### SDK 및 도구
 
-모든 로봇 공통.
+공용 도구와 인프라.
 
 | 하고 싶은 일 | 도구 |
 |---|---|
@@ -126,7 +126,8 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **여러 머신 간 ROS 브리지** | [ros1-bridger](https://github.com/limxdynamics/ros1-bridger) (Noetic) · [ros2-bridger](https://github.com/limxdynamics/ros2-bridger) (Foxy / Humble / Jazzy / Lyrical) |
 | **로봇 시각화하기** | [robot-visualization](https://github.com/limxdynamics/robot-visualization) (RViz, PlotJuggler) |
 | **수동 조종하기** | [robot-joystick](https://github.com/limxdynamics/robot-joystick) (가상 게임패드) |
-| **터미널 / AI 에이전트에서 명령하기** | [limx-cli](https://github.com/limxdynamics/limx-cli) (CLI + Scratch, JSON 출력) · [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli) (GradMotion 동작 생성) |
+| **터미널 / AI 에이전트에서 명령하기** | [limx-cli](https://github.com/limxdynamics/limx-cli) (CLI + Scratch, JSON 출력) |
+| **Flux 학습 프로젝트 / 작업 관리하기** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli) (Flux CLI `gm`: 프로젝트·학습 작업 생성, 실행, 로그, 체크포인트) |
 
 ### VLA 프레임워크(FluxVLA)
 
@@ -134,7 +135,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 
 | 하고 싶은 일 | 저장소 |
 |---|---|
-| **데이터 수집 및 버전 관리하기** | [FluxMimir](https://github.com/FluxVLA/FluxMimir) (오프라인 파이프라인, 자동 주석) |
+| **데이터 변환·주석·버전 관리하기** | [FluxMimir](https://github.com/FluxVLA/FluxMimir) (오프라인 파이프라인, 자동 주석) |
 | **VLA 정책 학습하기** | [FluxVLA](https://github.com/FluxVLA/FluxVLA) (올인원 플랫폼) |
 | **사람의 수정에서 학습하기** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger) (인간 참여형, 양팔) |
 | **양팔 협동 매니퓰레이션 시뮬레이션·데이터 수집·평가** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (Isaac Sim 4.5.0: 스킬 조합, 자동 데이터 수집, 벤치마크 평가) |
