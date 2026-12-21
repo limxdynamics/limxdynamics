@@ -69,7 +69,7 @@ Find work for your robot: [TRON1](https://github.com/limxdynamics/awesome-limx/b
 
 ### TRON2
 
-Modular robot — sole-foot or wheel-foot biped, dual-arm, or the DASF humanoid composite; TRON2A and TRON2B.
+Modular robot — sole-foot or wheel-foot biped, dual-arm, or DASF humanoid composite; TRON2A and TRON2B.
 
 | What you want to do | SF / WF biped · DASF humanoid | 6-DoF arm + gripper (YG) | Dual arm (DA / DACH) |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Modular robot — sole-foot or wheel-foot biped, dual-arm, or the DASF humanoid 
 
 ### TRON1
 
-Point-foot, sole-foot and wheel-foot variants.
+Biped robot — point-foot, sole-foot and wheel-foot variants.
 
 | What you want to do | TRON1 |
 |---|---|
@@ -96,7 +96,7 @@ Point-foot, sole-foot and wheel-foot variants.
 
 ### Oli
 
-Full-size humanoid — 31-DoF base; up to 53 joints with a dexterous hand.
+Full-size humanoid — 31 DoF (legs 2×6, waist 3, arms 2×7, head 2); up to 53 joints with dexterous hands.
 
 | What you want to do | Oli |
 |---|---|
@@ -108,7 +108,7 @@ Full-size humanoid — 31-DoF base; up to 53 joints with a dexterous hand.
 
 ### Luna
 
-Humanoid, 27 joints — whole-body motion such as dancing.
+Humanoid — 27 DoF (legs 2×6, waist 3, arms 2×5, head 2); whole-body motion such as dancing.
 
 | What you want to do | Luna |
 |---|---|
