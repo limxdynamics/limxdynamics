@@ -51,7 +51,7 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
   </picture>
 </p>
 
-<h2 align="center" id="クイックスタート">クイックスタート</h2>
+<h1 align="center" id="クイックスタート">クイックスタート</h1>
 
 **ブラウザですぐ試せます — インストールもロボットも不要。** 下のリンクから各ロボットのオンライン体験を開けます。
 
@@ -78,7 +78,7 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 
 **ローカルで動かす：** [10 分ガイド：学習済みポリシーをシミュレーションで動かす →](doc/quickstart_ja.md)
 
-<h2 align="center" id="limx-を使った成果">LimX を使った成果</h2>
+<h1 align="center" id="limx-を使った成果">LimX を使った成果</h1>
 
 <p align="center">
   <a href="https://github.com/limxdynamics/awesome-limx/blob/main/README_ja.md">
@@ -92,90 +92,105 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 
 **[Awesome LimX：LimX のロボットを使った論文、コード、データセット、競技成績、産業導入事例 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_ja.md)**
 
-<h2 align="center" id="オープンソースプロジェクト">オープンソースプロジェクト</h2>
+<h1 align="center" id="オープンソースプロジェクト">オープンソースプロジェクト</h1>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
 <p align="center"><sub>提携・購入のお問い合わせ：<a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
 
-<h3 align="center" id="tron2">TRON2</h3>
-
-モジュール式ロボット — TRON2A と TRON2B の 2 バージョンがあり、ソールフット二足、ホイールフット二足、双腕、上下を組み合わせた DASF ヒューマノイドに構成できます。
-
-| やりたいこと | SF / WF 二足 · DASF ヒューマノイド | 6 自由度アーム + グリッパー（YG） | 双腕（DA / DACH） |
-|---|---|---|---|
-| **ロボットモデルを入手する** | [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) | 同じリポジトリ（全バリエーション） | 同じリポジトリ（全バリエーション） |
-| **シミュレーションで動かす** | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim)（SF / WF / DASF）· [tron2_gazebo_ros](https://github.com/limxdynamics/tron2_gazebo_ros)（ROS Noetic；SF / WF のみ） | — | [tron2_mujoco_sim](https://github.com/limxdynamics/tron2_mujoco_sim)（DA / DACH）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（DACH_TRON2A；MuJoCo） |
-| **自分のポリシーを学習する** | [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab)（Isaac Lab；TRON2A SF / WF / DASF） | [TRON2_YG_LAB](https://github.com/limxdynamics/TRON2_YG_LAB)（Isaac Lab；TRON2A、アームとグリッパーを固定ペイロードとし、歩行ポリシーのみ学習） | — |
-| **RL ポリシーをデプロイする** | [tron2_rl_deploy_python](https://github.com/limxdynamics/tron2_rl_deploy_python)（ONNX；TRON2A SF / WF / DASF）· [tron2_rl_deploy_ros](https://github.com/limxdynamics/tron2_rl_deploy_ros)（ROS Noetic；TRON2A SF / WF のみ） | — | — |
-| **マニピュレーション / VLA** | — | — | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) + [tron2_env](https://github.com/limxdynamics/tron2_env)（実機で pi0/pi0.5）· [tron2_manipulation_controller](https://github.com/limxdynamics/tron2_manipulation_controller)（シミュレーション + SDK、VLA 再生） |
-| **視覚による把持デモを動かす** | — | [tron2_visual_grasp](https://github.com/limxdynamics/tron2_visual_grasp)（WFYG_TRON2A；OpenCV、CPU のみ） | — |
-| **自律ナビゲーション** | [tron2-navigation-ros2](https://github.com/limxdynamics/tron2-navigation-ros2)（ROS 2 Humble；TRON2 ホイールフット）· [tron2-navigation-pct-gpl](https://github.com/limxdynamics/tron2-navigation-pct-gpl) · [tron2-navigation-fastlio-gpl](https://github.com/limxdynamics/tron2-navigation-fastlio-gpl) | — | — |
+<h2 align="center">4 機種のロボット</h2>
 
 <h3 align="center" id="tron1">TRON1</h3>
 
 二足ロボット — TRON1A と TRON1B の 2 バージョンがあり、ポイントフット、ソールフット、ホイールフットの二足に構成できます。
 
-| やりたいこと | TRON1 |
-|---|---|
-| **ロボットモデルを入手する** | [tron1-robot-description](https://github.com/limxdynamics/tron1-robot-description) |
-| **シミュレーションで動かす** | [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) · [tron1-gazebo-ros](https://github.com/limxdynamics/tron1-gazebo-ros)（ROS 1）· [tron1-gazebo-ros2](https://github.com/limxdynamics/tron1-gazebo-ros2)（ROS 2） |
-| **自分のポリシーを学習する** | [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab)（Isaac Lab）· [tron1-rl-isaacgym](https://github.com/limxdynamics/tron1-rl-isaacgym)（Isaac Gym） |
-| **RL ポリシーをデプロイする** | [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) · [tron1-rl-deploy-ros](https://github.com/limxdynamics/tron1-rl-deploy-ros)（ROS 1）· [tron1-rl-deploy-ros2](https://github.com/limxdynamics/tron1-rl-deploy-ros2)（ROS 2）· [tron1-rl-deploy-arm](https://github.com/limxdynamics/tron1-rl-deploy-arm)（アームコントローラー） |
-| **地図作成、自己位置推定、ナビゲーション** | [tron1-ss](https://github.com/limxdynamics/tron1-ss)（LiDAR SLAM、ROS Noetic） |
-| **ロボットと会話する** | [tron1-agent](https://github.com/limxdynamics/tron1-agent)（音声コマンド、LLM 対話、TTS） |
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>ロボットモデルを入手する</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron1-robot-description">tron1-robot-description</a></td></tr>
+<tr><td width="25%"><b>シミュレーションで動かす</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron1-mujoco-sim">tron1-mujoco-sim</a> · <a href="https://github.com/limxdynamics/tron1-gazebo-ros">tron1-gazebo-ros</a>（ROS 1） · <a href="https://github.com/limxdynamics/tron1-gazebo-ros2">tron1-gazebo-ros2</a>（ROS 2）</td></tr>
+<tr><td width="25%"><b>自分のポリシーを学習する</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron1-rl-isaaclab">tron1-rl-isaaclab</a>（Isaac Lab） · <a href="https://github.com/limxdynamics/tron1-rl-isaacgym">tron1-rl-isaacgym</a>（Isaac Gym）</td></tr>
+<tr><td width="25%"><b>RL ポリシーをデプロイする</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron1-rl-deploy-python">tron1-rl-deploy-python</a> · <a href="https://github.com/limxdynamics/tron1-rl-deploy-ros">tron1-rl-deploy-ros</a>（ROS 1） · <a href="https://github.com/limxdynamics/tron1-rl-deploy-ros2">tron1-rl-deploy-ros2</a>（ROS 2） · <a href="https://github.com/limxdynamics/tron1-rl-deploy-arm">tron1-rl-deploy-arm</a>（アーム付き）</td></tr>
+<tr><td width="25%"><b>地図作成、自己位置推定、ナビゲーション</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron1-ss">tron1-ss</a>（LiDAR SLAM と経路計画）</td></tr>
+<tr><td width="25%"><b>ロボットと会話する</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron1-agent">tron1-agent</a>（音声コマンド、LLM 対話）</td></tr>
+</table>
 
-<h3 align="center" id="oli">Oli</h3>
+
+<h3 align="center" id="tron2">TRON2</h3>
+
+モジュール式ロボット — TRON2A と TRON2B の 2 バージョンがあり、ソールフット二足、ホイールフット二足、双腕、上下を組み合わせた DASF ヒューマノイドに構成できます。
+
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>ロボットモデルを入手する</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2-robot-description">tron2-robot-description</a>（TRON2A / TRON2B 全構成）</td></tr>
+<tr><td width="25%"><b>シミュレーションで動かす</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2_mujoco_sim">tron2_mujoco_sim</a> · <a href="https://github.com/limxdynamics/tron2_gazebo_ros">tron2_gazebo_ros</a>（ROS Noetic） · <a href="https://github.com/limxdynamics/tron2_manipulation_controller">tron2_manipulation_controller</a>（双腕シミュレーション）</td></tr>
+<tr><td width="25%"><b>自分のポリシーを学習する</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2_rl_lab">tron2_rl_lab</a>（Isaac Lab） · <a href="https://github.com/limxdynamics/TRON2_YG_LAB">TRON2_YG_LAB</a>（Isaac Lab；アームは固定ペイロード）</td></tr>
+<tr><td width="25%"><b>RL ポリシーをデプロイする</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2_rl_deploy_python">tron2_rl_deploy_python</a>（ONNX） · <a href="https://github.com/limxdynamics/tron2_rl_deploy_ros">tron2_rl_deploy_ros</a>（ROS Noetic）</td></tr>
+<tr><td width="25%"><b>マニピュレーション / VLA</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2_openpi">tron2_openpi</a> + <a href="https://github.com/limxdynamics/tron2_env">tron2_env</a>（実機で pi0/pi0.5）</td></tr>
+<tr><td width="25%"><b>視覚による把持デモを動かす</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2_visual_grasp">tron2_visual_grasp</a>（OpenCV、CPU のみ）</td></tr>
+<tr><td width="25%"><b>自律ナビゲーション</b></td><td width="75%"><a href="https://github.com/limxdynamics/tron2-navigation-ros2">tron2-navigation-ros2</a>（ROS 2 Humble） · <a href="https://github.com/limxdynamics/tron2-navigation-pct-gpl">tron2-navigation-pct-gpl</a> · <a href="https://github.com/limxdynamics/tron2-navigation-fastlio-gpl">tron2-navigation-fastlio-gpl</a></td></tr>
+</table>
+
+
+<h3 align="center" id="oli">Oli（HU_D04）</h3>
 
 フルサイズのヒューマノイド — 31 自由度（脚 2×6、腰 3、腕 2×7、頭 2）。多指ハンド装着時は最大 53 関節。
 
-| やりたいこと | Oli |
-|---|---|
-| **ロボットモデルを入手する** | [humanoid-description](https://github.com/limxdynamics/humanoid-description)（URDF、MuJoCo MJCF、USD） |
-| **シミュレーションで動かす** | [humanoid-mujoco-sim](https://github.com/limxdynamics/humanoid-mujoco-sim) |
-| **自分のポリシーを学習する** | [humanoid-rl-isaaclab](https://github.com/limxdynamics/humanoid-rl-isaaclab)（Isaac Lab） |
-| **RL ポリシーをデプロイする** | [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [humanoid-rl-deploy-cpp](https://github.com/limxdynamics/humanoid-rl-deploy-cpp)（純粋な C++）· [humanoid-rl-deploy-ros](https://github.com/limxdynamics/humanoid-rl-deploy-ros)（ROS 1）· [humanoid-rl-deploy-ros2](https://github.com/limxdynamics/humanoid-rl-deploy-ros2)（ROS 2） |
-| **人の動作をリターゲットする** | [GMR](https://github.com/limxdynamics/GMR) |
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>ロボットモデルを入手する</b></td><td width="75%"><a href="https://github.com/limxdynamics/humanoid-description">humanoid-description</a></td></tr>
+<tr><td width="25%"><b>シミュレーションで動かす</b></td><td width="75%"><a href="https://github.com/limxdynamics/humanoid-mujoco-sim">humanoid-mujoco-sim</a></td></tr>
+<tr><td width="25%"><b>自分のポリシーを学習する</b></td><td width="75%"><a href="https://github.com/limxdynamics/humanoid-rl-isaaclab">humanoid-rl-isaaclab</a>（Isaac Lab）</td></tr>
+<tr><td width="25%"><b>RL ポリシーをデプロイする</b></td><td width="75%"><a href="https://github.com/limxdynamics/humanoid-rl-deploy-python">humanoid-rl-deploy-python</a> · <a href="https://github.com/limxdynamics/humanoid-rl-deploy-cpp">humanoid-rl-deploy-cpp</a>（C++ のみ） · <a href="https://github.com/limxdynamics/humanoid-rl-deploy-ros">humanoid-rl-deploy-ros</a>（ROS 1） · <a href="https://github.com/limxdynamics/humanoid-rl-deploy-ros2">humanoid-rl-deploy-ros2</a>（ROS 2）</td></tr>
+<tr><td width="25%"><b>人の動作をリターゲットする</b></td><td width="75%"><a href="https://github.com/limxdynamics/GMR">GMR</a></td></tr>
+</table>
 
-<h3 align="center" id="luna">Luna</h3>
+
+<h3 align="center" id="luna">Luna（HU_L04）</h3>
 
 フルサイズのヒューマノイド — 27 自由度（脚 2×6、腰 3、腕 2×5、頭 2）。ダンスなどの全身動作に対応。
 
-| やりたいこと | Luna |
-|---|---|
-| **ロボットモデルを入手する** | [luna-description](https://github.com/limxdynamics/luna-description)（URDF、MuJoCo MJCF、NVIDIA USD） |
-| **人の動作をリターゲットする** | [GMR](https://github.com/limxdynamics/GMR) |
-| **動作ポリシーを学習する（ダンス）** | [luna-beyondmimic](https://github.com/limxdynamics/luna-beyondmimic)（BeyondMimic、Isaac Lab） |
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>ロボットモデルを入手する</b></td><td width="75%"><a href="https://github.com/limxdynamics/luna-description">luna-description</a></td></tr>
+<tr><td width="25%"><b>人の動作をリターゲットする</b></td><td width="75%"><a href="https://github.com/limxdynamics/GMR">GMR</a></td></tr>
+<tr><td width="25%"><b>自分の動作ポリシーを学習する</b></td><td width="75%"><a href="https://github.com/limxdynamics/luna-beyondmimic">luna-beyondmimic</a>（Isaac Lab）</td></tr>
+</table>
+
+
+<h2 align="center">ツールとエコシステム</h2>
 
 <h3 align="center" id="sdk-とツール">SDK とツール</h3>
 
-共有ツールとインフラ。
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>自分のコントローラーを書く</b></td><td width="75%"><a href="https://github.com/limxdynamics/limxsdk-lowlevel">limxsdk-lowlevel</a>（C++ と Python の例）</td></tr>
+<tr><td width="25%"><b>複数のマシン間で ROS をつなぐ</b></td><td width="75%"><a href="https://github.com/limxdynamics/ros1-bridger">ros1-bridger</a>（Noetic） · <a href="https://github.com/limxdynamics/ros2-bridger">ros2-bridger</a>（Foxy / Humble / Jazzy / Lyrical）</td></tr>
+<tr><td width="25%"><b>ロボットを可視化する</b></td><td width="75%"><a href="https://github.com/limxdynamics/robot-visualization">robot-visualization</a>（RViz、PlotJuggler）</td></tr>
+<tr><td width="25%"><b>手動で操作する</b></td><td width="75%"><a href="https://github.com/limxdynamics/robot-joystick">robot-joystick</a>（仮想ゲームパッド）</td></tr>
+<tr><td width="25%"><b>ターミナル / AI エージェントから操作する</b></td><td width="75%"><a href="https://github.com/limxdynamics/limx-cli">limx-cli</a>（CLI + Scratch、JSON 出力）</td></tr>
+<tr><td width="25%"><b>Flux の学習プロジェクト / タスクを管理する</b></td><td width="75%"><a href="https://github.com/limxdynamics/gradmotion-cli">gradmotion-cli</a>（Flux CLI <code>gm</code>：学習タスクとチェックポイント）</td></tr>
+</table>
 
-| やりたいこと | ツール |
-|---|---|
-| **自分のコントローラーを書く** | [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)（C++ と Python） |
-| **複数のマシン間で ROS をつなぐ** | [ros1-bridger](https://github.com/limxdynamics/ros1-bridger)（Noetic）· [ros2-bridger](https://github.com/limxdynamics/ros2-bridger)（Foxy / Humble / Jazzy / Lyrical） |
-| **ロボットを可視化する** | [robot-visualization](https://github.com/limxdynamics/robot-visualization)（RViz、PlotJuggler） |
-| **手動で操作する** | [robot-joystick](https://github.com/limxdynamics/robot-joystick)（仮想ゲームパッド） |
-| **ターミナル / AI エージェントから操作する** | [limx-cli](https://github.com/limxdynamics/limx-cli)（CLI + Scratch、JSON 出力） |
-| **Flux の学習プロジェクト / タスクを管理する** | [gradmotion-cli](https://github.com/limxdynamics/gradmotion-cli)（Flux CLI `gm`：プロジェクト・学習タスクの作成、実行、ログ、チェックポイント） |
 
 <h3 align="center" id="vla-フレームワークfluxvla">VLA フレームワーク（FluxVLA）</h3>
 
-具身智能のためのオールインワン VLA エンジニアリングプラットフォーム — データ、学習、評価から実機デプロイまでを一貫してカバー。各種 VLA / WAM モデル、LIBERO・RoboCasa GR1・RoboTwin などのベンチマーク、Franka（単腕・双腕）や Oli の全身といった実機に対応します。
+具身智能のためのオールインワン VLA エンジニアリングプラットフォーム — データ、学習、評価から実機デプロイまで。
 
-| やりたいこと | リポジトリ |
-|---|---|
-| **データを変換・アノテーション・バージョン管理する** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（オフラインパイプライン、自動アノテーション） |
-| **VLA ポリシーを学習する** | [FluxVLA](https://github.com/FluxVLA/FluxVLA)（オールインワン プラットフォーム） |
-| **人の修正から学習する** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger)（人間参加型、双腕） |
-| **双腕協調マニピュレーションのシミュレーション・データ収集・評価** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（Isaac Sim 4.5.0：スキル組み合わせ、自動データ収集、ベンチマーク評価） |
-| **ポリシーを評価する** | [FluxThemis](https://github.com/FluxVLA/FluxThemis)（シミュレーション + 実機、単一モデルインターフェース） |
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>データを変換・アノテーション・バージョン管理する</b></td><td width="75%"><a href="https://github.com/FluxVLA/FluxMimir">FluxMimir</a>（オフラインパイプライン、自動アノテーション）</td></tr>
+<tr><td width="25%"><b>VLA ポリシーを学習する</b></td><td width="75%"><a href="https://github.com/FluxVLA/FluxVLA">FluxVLA</a>（オールインワン プラットフォーム）</td></tr>
+<tr><td width="25%"><b>人の修正から学習する</b></td><td width="75%"><a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger</a>（人間参加型、双腕）</td></tr>
+<tr><td width="25%"><b>双腕マニピュレーションのシミュレーションと評価</b></td><td width="75%"><a href="https://github.com/FluxVLA/FluxBisim">FluxBisim</a>（Isaac Sim 4.5；自動データ収集、評価）</td></tr>
+<tr><td width="25%"><b>VLA ポリシーを評価する</b></td><td width="75%"><a href="https://github.com/FluxVLA/FluxThemis">FluxThemis</a>（シミュレーション + 実機）</td></tr>
+</table>
+
 
 <h3 align="center" id="エコシステムとコミュニティ">エコシステムとコミュニティ</h3>
 
-| | プロジェクト |
-|---|---|
-| **ホームページ** | [limxdynamics](https://github.com/limxdynamics/limxdynamics) |
-| **ほかの人の成果を見る** | [awesome-limx](https://github.com/limxdynamics/awesome-limx)（ロボットごとに 1 ページ） |
-| **業界動向を追う** | [embodied-ai-insights](https://github.com/limxdynamics/embodied-ai-insights)（月次レポート） |
-| **ハッカソン / 競技** | [troncamp-mani](https://github.com/limxdynamics/troncamp-mani) · [troncamp-web-mani](https://github.com/limxdynamics/troncamp-web-mani) · [troncamp-web-locomotion](https://github.com/limxdynamics/troncamp-web-locomotion) |
+<table width="100%">
+<tr><th width="25%">やりたいこと</th><th width="75%">ここから</th></tr>
+<tr><td width="25%"><b>オープンソースのホームを見る</b></td><td width="75%"><a href="https://github.com/limxdynamics/limxdynamics">limxdynamics</a></td></tr>
+<tr><td width="25%"><b>ほかの人の成果を見る</b></td><td width="75%"><a href="https://github.com/limxdynamics/awesome-limx">awesome-limx</a>（ロボットごとに 1 ページ）</td></tr>
+<tr><td width="25%"><b>業界動向を追う</b></td><td width="75%"><a href="https://github.com/limxdynamics/embodied-ai-insights">embodied-ai-insights</a>（月次レポート）</td></tr>
+<tr><td width="25%"><b>ハッカソン / 競技</b></td><td width="75%"><a href="https://github.com/limxdynamics/troncamp-mani">troncamp-mani</a> · <a href="https://github.com/limxdynamics/troncamp-web-mani">troncamp-web-mani</a> · <a href="https://github.com/limxdynamics/troncamp-web-locomotion">troncamp-web-locomotion</a></td></tr>
+</table>
