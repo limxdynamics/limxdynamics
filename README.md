@@ -80,7 +80,15 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 <h2 align="center" id="built-with-limx">Built with LimX</h2>
 
-<p align="center"><a href="https://github.com/limxdynamics/awesome-limx"><img src="doc/awesome-limx-banner.png" width="760" alt="Awesome LimX — what people build with LimX"></a></p>
+<p align="center">
+  <a href="https://github.com/limxdynamics/awesome-limx">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="doc/awesome-limx-banner.png">
+      <img src="doc/awesome-limx-banner.png" width="720" alt="Awesome LimX — what people build with LimX">
+    </picture>
+  </a>
+</p>
 
 **[Awesome LimX: papers, code, datasets, competition results and industry deployments built on LimX robots →](https://github.com/limxdynamics/awesome-limx)**
 
