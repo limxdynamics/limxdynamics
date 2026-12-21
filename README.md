@@ -67,6 +67,9 @@ Find work for your robot: [TRON1](https://github.com/limxdynamics/awesome-limx/b
 
 ## Open Source Projects
 
+<p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
+<p align="center"><sub>For partnership and procurement inquiries, contact <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
+
 ### TRON2
 
 Modular robot — available as TRON2A and TRON2B; can be configured as a sole-foot biped, a wheel-foot biped, a dual-arm setup, or a DASF humanoid combining upper and lower body.

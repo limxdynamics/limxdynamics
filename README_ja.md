@@ -67,6 +67,9 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 
 ## オープンソースプロジェクト
 
+<p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
+<p align="center"><sub>提携・購入のお問い合わせ：<a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
+
 ### TRON2
 
 モジュール式ロボット — TRON2A と TRON2B の 2 バージョンがあり、ソールフット二足、ホイールフット二足、双腕、上下を組み合わせた DASF ヒューマノイドに構成できます。

@@ -67,6 +67,9 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 
 ## 오픈소스 프로젝트
 
+<p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
+<p align="center"><sub>제휴 및 구매 문의: <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
+
 ### TRON2
 
 모듈형 로봇 — TRON2A와 TRON2B 두 가지 버전이 있으며, 솔 풋 이족, 휠 풋 이족, 양팔, 상하 조합 DASF 휴머노이드로 구성할 수 있습니다.
