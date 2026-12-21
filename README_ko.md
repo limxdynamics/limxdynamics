@@ -53,11 +53,16 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 
 <h2 align="center" id="빠른-시작">빠른 시작</h2>
 
-**[10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기 →](doc/quickstart_ko.md)**
+<p align="center"><sub><b>브라우저에서 바로 체험하세요 — 설치도, 로봇도 필요 없습니다.</b>카드를 클릭하면 Hugging Face의 공식 정책으로 로봇을 움직여 볼 수 있습니다.</sub></p>
 
-설치 없이: [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)에서 Hugging Face의 공식 정책으로 브라우저에서 바로 로봇을 조종해 보세요.
+<p align="center">
+  <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><img src="doc/quickstart-cards/tron1.ko.png" width="220" alt="TRON1 Teleop — 포인트 풋, 솔 풋, 휠 풋 형태를 수시로 전환하고 키보드로 걷기·회전."></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><img src="doc/quickstart-cards/tron2.ko.png" width="220" alt="TRON2 Teleop — 솔 풋, 휠 풋, 양팔 형태를 수시로 전환하고 키보드로 이동."></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><img src="doc/quickstart-cards/oli.ko.png" width="220" alt="Oli Teleop — 풀사이즈 휴머노이드. 키보드로 걷고, 버튼 하나로 손을 흔듭니다."></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><img src="doc/quickstart-cards/luna.ko.png" width="220" alt="Luna Viewer — Luna를 3D로 보기, 춤 재생, 각 관절을 직접 드래그해 움직이기."></a>
+</p>
 
-LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬레이터**와 **RL 컨트롤러**가 [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel)를 통해 `127.0.0.1`에서 통신합니다. 접속 대상을 로봇 IP로 바꾸면 같은 코드로 실제 로봇을 구동할 수 있습니다.
+**로컬에서 실행하기:** [10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기 →](doc/quickstart_ko.md)
 
 <h2 align="center" id="limx로-만든-것들">LimX로 만든 것들</h2>
 

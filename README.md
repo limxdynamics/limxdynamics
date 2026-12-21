@@ -53,11 +53,16 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 <h2 align="center" id="quick-start">Quick Start</h2>
 
-**[10-minute guide: run a trained policy in simulation →](doc/quickstart.md)**
+<p align="center"><sub><b>Try it in your browser — no install and no robot needed.</b> Click a robot to run the official policy on Hugging Face.</sub></p>
 
-No install at all: drive a robot in your browser with [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer), running the official policies on Hugging Face.
+<p align="center">
+  <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><img src="doc/quickstart-cards/tron1.en.png" width="220" alt="TRON1 Teleop — switch between point-foot, sole-foot and wheel-foot forms; walk and turn with the keyboard."></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><img src="doc/quickstart-cards/tron2.en.png" width="220" alt="TRON2 Teleop — switch between sole-foot, wheel-foot and dual-arm forms; move with the keyboard."></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><img src="doc/quickstart-cards/oli.en.png" width="220" alt="Oli Teleop — full-size humanoid: walk with the keyboard, and wave hello at the press of a button."></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><img src="doc/quickstart-cards/luna.en.png" width="220" alt="Luna Viewer — view Luna in 3D, play a dance, or drag each joint yourself."></a>
+</p>
 
-Every LimX stack is the same two-process pattern — a **MuJoCo simulator** and an **RL controller** talking over the [LimX SDK](https://github.com/limxdynamics/limxsdk-lowlevel) on `127.0.0.1`. Point the controller at a robot IP instead and the same code drives real hardware.
+**Run it locally:** [10-minute guide: run a trained policy in simulation →](doc/quickstart.md)
 
 <h2 align="center" id="built-with-limx">Built with LimX</h2>
 
