@@ -92,8 +92,6 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 **[Awesome LimX: papers, code, datasets, competition results and industry deployments built on LimX robots →](https://github.com/limxdynamics/awesome-limx)**
 
-Find work for your robot: [TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna.md)
-
 <h2 align="center" id="open-source-projects">Open Source Projects</h2>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>

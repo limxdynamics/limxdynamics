@@ -92,8 +92,6 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 
 **[Awesome LimX: LimX 로봇으로 만든 논문, 코드, 데이터셋, 대회 성적, 산업 도입 사례 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_ko.md)**
 
-로봇별로 찾기: [TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_ko.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_ko.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_ko.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_ko.md)
-
 <h2 align="center" id="오픈소스-프로젝트">오픈소스 프로젝트</h2>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>

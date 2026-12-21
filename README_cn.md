@@ -92,8 +92,6 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 **[Awesome LimX：基于逐际动力机器人的论文、代码、数据集、比赛成绩和行业应用 →](https://github.com/limxdynamics/awesome-limx/blob/main/README_cn.md)**
 
-按机型查找：[TRON1](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON1_cn.md) · [TRON2](https://github.com/limxdynamics/awesome-limx/blob/main/robots/TRON2_cn.md) · [Oli](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Oli_cn.md) · [Luna](https://github.com/limxdynamics/awesome-limx/blob/main/robots/Luna_cn.md)
-
 <h2 align="center" id="开源项目">开源项目</h2>
 
 <p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91%E8%80%85%E7%BE%A4-%E6%89%AB%E7%A0%81%E5%8A%A0%E5%85%A5%20%C2%B7%20%E8%A6%86%E7%9B%96%E5%85%A8%E9%83%A8%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信开发者社区"></a></p>
