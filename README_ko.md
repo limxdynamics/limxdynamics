@@ -58,19 +58,19 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 <table align="center">
 <tr>
 <td align="center">
-<img src="doc/quickstart-cards/tron1.ko.v3.png" width="220" alt="TRON1 Teleop — 포인트 풋, 솔 풋, 휠 풋 형태를 수시로 전환하고 키보드로 걷기·회전."><br>
+<img src="doc/quickstart-cards/screen-tron1.jpg" width="220" alt="TRON1 Teleop — 포인트 풋, 솔 풋, 휠 풋 형태를 수시로 전환하고 키보드로 걷기·회전."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><b>TRON1 Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/tron2.ko.v3.png" width="220" alt="TRON2 Teleop — 솔 풋, 휠 풋, 양팔 형태를 수시로 전환하고 키보드로 이동."><br>
+<img src="doc/quickstart-cards/screen-tron2.jpg" width="220" alt="TRON2 Teleop — 솔 풋, 휠 풋, 양팔 형태를 수시로 전환하고 키보드로 이동."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><b>TRON2 Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/oli.ko.v3.png" width="220" alt="Oli Teleop — 풀사이즈 휴머노이드. 키보드로 걷고, 버튼 하나로 손을 흔듭니다."><br>
+<img src="doc/quickstart-cards/screen-oli.jpg" width="220" alt="Oli Teleop — 풀사이즈 휴머노이드. 키보드로 걷고, 버튼 하나로 손을 흔듭니다."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><b>Oli Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/luna.ko.v3.png" width="220" alt="Luna Viewer — Luna를 3D로 보기, 춤 재생, 각 관절을 직접 드래그해 움직이기."><br>
+<img src="doc/quickstart-cards/screen-luna.jpg" width="220" alt="Luna Viewer — Luna를 3D로 보기, 춤 재생, 각 관절을 직접 드래그해 움직이기."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><b>Luna Viewer</b></a>
 </td>
 </tr>
