@@ -131,7 +131,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 
 ### VLA 框架（FluxVLA）
 
-面向具身智能的一站式 VLA 工程平台 —— 从数据、训练、评测到真机部署的完整流程。不限于 TRON2：支持多种 VLA / WAM 模型，LIBERO、RoboCasa GR1、RoboTwin 等基准，以及 Franka 单/双臂、Oli 全身等真机。
+面向具身智能的一站式 VLA 工程平台 —— 从数据、训练、评测到真机部署的完整流程。支持多种 VLA / WAM 模型，LIBERO、RoboCasa GR1、RoboTwin 等基准，以及 Franka 单/双臂、Oli 全身等真机。
 
 | 我想… | 仓库 |
 |---|---|
