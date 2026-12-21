@@ -130,7 +130,7 @@ For every robot.
 
 ### VLA framework (FluxVLA)
 
-Model-agnostic manipulation stack, used with TRON2.
+One-stop VLA engineering platform for embodied intelligence — from data and training to real-robot deployment. Not limited to TRON2: supports a range of VLA / WAM models, benchmarks such as LIBERO, RoboCasa GR1 and RoboTwin, and real robots including Franka (single/dual arm) and Oli whole-body.
 
 | What you want to do | Repository |
 |---|---|
