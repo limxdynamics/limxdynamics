@@ -53,7 +53,7 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 
 <h2 align="center" id="빠른-시작">빠른 시작</h2>
 
-<p align="center"><sub><b>브라우저에서 바로 체험하세요 — 설치도, 로봇도 필요 없습니다.</b>아래 링크에서 각 로봇의 온라인 체험을 열어 보세요.</sub></p>
+<p align="center"><b>브라우저에서 바로 체험하세요 — 설치도, 로봇도 필요 없습니다.</b>아래 링크에서 각 로봇의 온라인 체험을 열어 보세요.</p>
 
 <table align="center">
 <tr>
@@ -76,7 +76,7 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 </tr>
 </table>
 
-**로컬에서 실행하기:** [10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기 →](doc/quickstart_ko.md)
+<p align="center"><b>로컬에서 실행하기:</b> <a href="doc/quickstart_ko.md">10분 가이드: 학습된 정책을 시뮬레이션에서 실행하기 →</a></p>
 
 <h2 align="center" id="limx로-만든-것들">LimX로 만든 것들</h2>
 

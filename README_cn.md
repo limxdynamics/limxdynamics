@@ -53,7 +53,7 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 <h2 align="center" id="快速上手">快速上手</h2>
 
-<p align="center"><sub><b>不用装软件，也不用买机器人。</b>下面是四款机器人的在线体验，点下方的链接就能玩。</sub></p>
+<p align="center"><b>不用装软件，也不用买机器人。</b>下面是四款机器人的在线体验，点下方的链接就能玩。</p>
 
 <table align="center">
 <tr>
@@ -76,7 +76,7 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 </tr>
 </table>
 
-**想在本地跑？** [十分钟指南：先在仿真里跑起一个训练好的策略 →](doc/quickstart_cn.md)
+<p align="center"><b>想在本地跑？</b> <a href="doc/quickstart_cn.md">十分钟指南：先在仿真里跑起一个训练好的策略 →</a></p>
 
 <h2 align="center" id="用-limx-做了什么">用 LimX 做了什么</h2>
 
