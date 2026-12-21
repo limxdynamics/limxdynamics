@@ -137,7 +137,7 @@ One-stop VLA engineering platform for embodied intelligence — from data and tr
 | **Collect and version data** | [FluxMimir](https://github.com/FluxVLA/FluxMimir) (offline pipeline, auto-annotation) |
 | **Train a VLA policy** | [FluxVLA](https://github.com/FluxVLA/FluxVLA) (all-in-one platform) |
 | **Learn from human corrections** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger) (human-in-the-loop, dual-arm) |
-| **Simulate bimanual manipulation** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (IsaacSim) |
+| **Simulate, collect data and benchmark dual-arm collaborative manipulation** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (Isaac Sim 4.5.0: skill composition, automatic data collection, benchmark evaluation) |
 | **Benchmark policies** | [FluxThemis](https://github.com/FluxVLA/FluxThemis) (sim + real, one model interface) |
 
 ### Ecosystem & community

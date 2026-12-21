@@ -137,7 +137,7 @@ LimX のスタックはすべて同じ 2 プロセス構成です。**MuJoCo シ
 | **データを収集・バージョン管理する** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（オフラインパイプライン、自動アノテーション） |
 | **VLA ポリシーを学習する** | [FluxVLA](https://github.com/FluxVLA/FluxVLA)（オールインワン プラットフォーム） |
 | **人の修正から学習する** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger)（人間参加型、双腕） |
-| **双腕マニピュレーションをシミュレーションする** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（IsaacSim） |
+| **双腕協調マニピュレーションのシミュレーション・データ収集・評価** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（Isaac Sim 4.5.0：スキル組み合わせ、自動データ収集、ベンチマーク評価） |
 | **ポリシーを評価する** | [FluxThemis](https://github.com/FluxVLA/FluxThemis)（シミュレーション + 実機、単一モデルインターフェース） |
 
 ### エコシステムとコミュニティ

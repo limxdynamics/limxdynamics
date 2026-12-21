@@ -135,7 +135,7 @@ LimX 各条技术栈都是同一个结构：**MuJoCo 仿真器**和 **RL 控制�
 | **采集并管理数据** | [FluxMimir](https://github.com/FluxVLA/FluxMimir)（离线管线、自动标注） |
 | **训练 VLA 策略** | [FluxVLA](https://github.com/FluxVLA/FluxVLA)（一体化平台） |
 | **从人工纠错中学习** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger)（人在回路、双臂） |
-| **双臂操作仿真** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（IsaacSim） |
+| **双臂协同操作仿真、数据采集与评测** | [FluxBisim](https://github.com/FluxVLA/FluxBisim)（Isaac Sim 4.5.0：技能组合、自动数据采集、基准评测） |
 | **评测策略** | [FluxThemis](https://github.com/FluxVLA/FluxThemis)（仿真与真机统一评测） |
 
 ### 生态与社区

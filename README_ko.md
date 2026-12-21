@@ -137,7 +137,7 @@ LimX의 모든 스택은 같은 2-프로세스 구조입니다. **MuJoCo 시뮬�
 | **데이터 수집 및 버전 관리하기** | [FluxMimir](https://github.com/FluxVLA/FluxMimir) (오프라인 파이프라인, 자동 주석) |
 | **VLA 정책 학습하기** | [FluxVLA](https://github.com/FluxVLA/FluxVLA) (올인원 플랫폼) |
 | **사람의 수정에서 학습하기** | [FluxDAgger](https://github.com/FluxVLA/FluxDAgger) (인간 참여형, 양팔) |
-| **양팔 매니퓰레이션 시뮬레이션** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (IsaacSim) |
+| **양팔 협동 매니퓰레이션 시뮬레이션·데이터 수집·평가** | [FluxBisim](https://github.com/FluxVLA/FluxBisim) (Isaac Sim 4.5.0: 스킬 조합, 자동 데이터 수집, 벤치마크 평가) |
 | **정책 벤치마크** | [FluxThemis](https://github.com/FluxVLA/FluxThemis) (시뮬레이션 + 실제 로봇, 단일 모델 인터페이스) |
 
 ### 생태계와 커뮤니티
