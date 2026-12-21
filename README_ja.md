@@ -83,7 +83,7 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 <p align="center">
   <a href="https://github.com/limxdynamics/awesome-limx/blob/main/README_ja.md">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-ja-dark.png">
+      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-ja-dark-v2.png">
       <source media="(prefers-color-scheme: light)" srcset="doc/awesome-limx-banner-ja.png">
       <img src="doc/awesome-limx-banner-ja.png" width="720" alt="Awesome LimX — LimX のロボットを使った成果">
     </picture>

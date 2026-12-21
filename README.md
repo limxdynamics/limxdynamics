@@ -83,7 +83,7 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 <p align="center">
   <a href="https://github.com/limxdynamics/awesome-limx">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-dark.png">
+      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-dark-v2.png">
       <source media="(prefers-color-scheme: light)" srcset="doc/awesome-limx-banner.png">
       <img src="doc/awesome-limx-banner.png" width="720" alt="Awesome LimX — what people build with LimX">
     </picture>
