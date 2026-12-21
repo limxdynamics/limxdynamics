@@ -83,7 +83,7 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 <p align="center">
   <a href="https://github.com/limxdynamics/awesome-limx/blob/main/README_cn.md">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-cn-dark-v2.png">
+      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-cn-dark-transparent.png">
       <source media="(prefers-color-scheme: light)" srcset="doc/awesome-limx-banner-cn.png">
       <img src="doc/awesome-limx-banner-cn.png" width="720" alt="Awesome LimX — 大家用 LimX 机器人做了什么">
     </picture>

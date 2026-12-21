@@ -83,7 +83,7 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 <p align="center">
   <a href="https://github.com/limxdynamics/awesome-limx/blob/main/README_ko.md">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-ko-dark-v2.png">
+      <source media="(prefers-color-scheme: dark)" srcset="doc/awesome-limx-banner-ko-dark-transparent.png">
       <source media="(prefers-color-scheme: light)" srcset="doc/awesome-limx-banner-ko.png">
       <img src="doc/awesome-limx-banner-ko.png" width="720" alt="Awesome LimX — LimX로 만든 것들">
     </picture>
