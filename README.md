@@ -83,7 +83,7 @@ Modular robot — available as TRON2A and TRON2B; can be configured as a sole-fo
 
 ### TRON1
 
-Biped robot — point-foot, sole-foot and wheel-foot variants.
+Biped robot — available as TRON1A and TRON1B; can be configured as a point-foot, sole-foot or wheel-foot biped.
 
 | What you want to do | TRON1 |
 |---|---|
