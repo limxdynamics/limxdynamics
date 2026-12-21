@@ -58,19 +58,19 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 <table align="center">
 <tr>
 <td align="center">
-<img src="doc/quickstart-cards/tron1.cn.png" width="220" alt="TRON1 Teleop — 点足、足底、轮足三种形态随时切换，键盘控制走路、转弯。"><br>
+<img src="doc/quickstart-cards/tron1.cn.png?v=2" width="220" alt="TRON1 Teleop — 点足、足底、轮足三种形态随时切换，键盘控制走路、转弯。"><br>
 <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><b>TRON1 Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/tron2.cn.png" width="220" alt="TRON2 Teleop — 足底、轮足、双臂三种形态随时切换，键盘控制移动。"><br>
+<img src="doc/quickstart-cards/tron2.cn.png?v=2" width="220" alt="TRON2 Teleop — 足底、轮足、双臂三种形态随时切换，键盘控制移动。"><br>
 <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><b>TRON2 Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/oli.cn.png" width="220" alt="Oli Teleop — 全尺寸人形，键盘控制走路，按一下还会挥手打招呼。"><br>
+<img src="doc/quickstart-cards/oli.cn.png?v=2" width="220" alt="Oli Teleop — 全尺寸人形，键盘控制走路，按一下还会挥手打招呼。"><br>
 <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><b>Oli Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/luna.cn.png" width="220" alt="Luna Viewer — 3D 查看 Luna，播放一段舞蹈，也能自己拖动每个关节。"><br>
+<img src="doc/quickstart-cards/luna.cn.png?v=2" width="220" alt="Luna Viewer — 3D 查看 Luna，播放一段舞蹈，也能自己拖动每个关节。"><br>
 <a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><b>Luna Viewer</b></a>
 </td>
 </tr>

@@ -58,19 +58,19 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 <table align="center">
 <tr>
 <td align="center">
-<img src="doc/quickstart-cards/tron1.en.png" width="220" alt="TRON1 Teleop — switch between point-foot, sole-foot and wheel-foot forms; walk and turn with the keyboard."><br>
+<img src="doc/quickstart-cards/tron1.en.png?v=2" width="220" alt="TRON1 Teleop — switch between point-foot, sole-foot and wheel-foot forms; walk and turn with the keyboard."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><b>TRON1 Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/tron2.en.png" width="220" alt="TRON2 Teleop — switch between sole-foot, wheel-foot and dual-arm forms; move with the keyboard."><br>
+<img src="doc/quickstart-cards/tron2.en.png?v=2" width="220" alt="TRON2 Teleop — switch between sole-foot, wheel-foot and dual-arm forms; move with the keyboard."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><b>TRON2 Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/oli.en.png" width="220" alt="Oli Teleop — full-size humanoid: walk with the keyboard, and wave hello at the press of a button."><br>
+<img src="doc/quickstart-cards/oli.en.png?v=2" width="220" alt="Oli Teleop — full-size humanoid: walk with the keyboard, and wave hello at the press of a button."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><b>Oli Teleop</b></a>
 </td>
 <td align="center">
-<img src="doc/quickstart-cards/luna.en.png" width="220" alt="Luna Viewer — view Luna in 3D, play a dance, or drag each joint yourself."><br>
+<img src="doc/quickstart-cards/luna.en.png?v=2" width="220" alt="Luna Viewer — view Luna in 3D, play a dance, or drag each joint yourself."><br>
 <a href="https://huggingface.co/spaces/limxdynamics/luna-viewer"><b>Luna Viewer</b></a>
 </td>
 </tr>
