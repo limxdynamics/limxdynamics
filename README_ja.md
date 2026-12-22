@@ -14,6 +14,8 @@
 
 LimX Dynamics（逐際動力）は、フルサイズのヒューマノイドロボットを中心とする汎用ロボット企業で、二足・四足ロボットなどの革新的な製品を開発してきました。
 
+LimX Dynamics は Embodied AI による破壊的イノベーションに取り組み、汎用人工知能（AGI）の汎化能力を物理世界で発揮させることを目指しています。中核となるソフトウェアとハードウェア技術の革新、そしてヒューマノイドロボット向けの独自の基盤モデルの構築を通じて、イノベーターやインテグレーターのための移動・操作（loco-manipulation）ロボットプラットフォームと Embodied AI ツールキットを提供します。研究開発、製造、商業サービス、家庭サービスなど、B2B・B2C の幅広い分野での Embodied AI の活用を推進しています。
+
 <p align="center">
   <a href="https://www.limxdynamics.com/"><img src="https://img.shields.io/badge/Website-24292f?style=flat&logo=googlechrome&logoColor=white&logoSize=auto" alt="Website" height="24"></a>&nbsp;
   <a href="https://huggingface.co/limxdynamics"><img src="https://img.shields.io/badge/HuggingFace-24292f?style=flat&logo=huggingface&logoColor=white&logoSize=auto" alt="HuggingFace" height="24"></a>&nbsp;

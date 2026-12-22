@@ -14,6 +14,8 @@
 
 LimX Dynamics（逐际动力）是一家通用机器人公司，专注于全尺寸人形机器人，并已研发出双足、四足等系列创新产品。
 
+LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。我们的目标是让通用人工智能（AGI）的泛化能力在物理世界充分释放。基于革命性的核心软硬件技术，并为人形机器人构建首创的基础模型（foundation model），我们希望为创新者与集成商提供移动操作（loco-manipulation）机器人平台与具身智能工具集，推动具身智能在 B2B 与 B2C 领域（包括研发、制造、商务与家庭服务）的广泛应用。
+
 <p align="center">
   <a href="https://www.limxdynamics.com/"><img src="https://img.shields.io/badge/Website-24292f?style=flat&logo=googlechrome&logoColor=white&logoSize=auto" alt="Website" height="24"></a>&nbsp;
   <a href="https://huggingface.co/limxdynamics"><img src="https://img.shields.io/badge/HuggingFace-24292f?style=flat&logo=huggingface&logoColor=white&logoSize=auto" alt="HuggingFace" height="24"></a>&nbsp;

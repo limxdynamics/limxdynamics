@@ -14,6 +14,8 @@
 
 LimX Dynamics(逐际动力)는 풀사이즈 휴머노이드 로봇에 집중하는 범용 로봇 기업으로, 이족·사족 로봇 등 혁신적인 제품을 개발해 왔습니다.
 
+LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인공지능(AGI)의 일반화 능력을 물리 세계에서 발휘하는 것을 목표로 합니다. 핵심 소프트웨어·하드웨어 기술의 혁신과 휴머노이드 로봇을 위한 독자적인 파운데이션 모델 구축을 바탕으로, 혁신가와 통합 사업자를 위한 이동·조작(loco-manipulation) 로봇 플랫폼과 Embodied AI 툴킷을 제공합니다. 연구개발, 제조, 상업 서비스, 가정 서비스 등 B2B·B2C 전반에서 Embodied AI의 폭넓은 활용을 추진하고 있습니다.
+
 <p align="center">
   <a href="https://www.limxdynamics.com/"><img src="https://img.shields.io/badge/Website-24292f?style=flat&logo=googlechrome&logoColor=white&logoSize=auto" alt="Website" height="24"></a>&nbsp;
   <a href="https://huggingface.co/limxdynamics"><img src="https://img.shields.io/badge/HuggingFace-24292f?style=flat&logo=huggingface&logoColor=white&logoSize=auto" alt="HuggingFace" height="24"></a>&nbsp;
