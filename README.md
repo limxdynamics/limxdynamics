@@ -109,7 +109,6 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 </p>
 
 <p align="center">
-  <a href="https://modelscope.cn/organization/LimXDynamics?tab=all"><img src="https://img.shields.io/badge/ModelScope-24292f?style=flat&logo=modelscope&logoColor=white&logoSize=auto" alt="ModelScope" height="24"></a>&nbsp;
   <a href="https://career.limxdynamics.com/"><img src="https://img.shields.io/badge/Careers-24292f?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iNy41IiB3aWR0aD0iMTgiIGhlaWdodD0iMTIuNSIgcng9IjIiLz48cGF0aCBkPSJNOC41IDcuNVY2YTIgMiAwIDAgMSAyLTJoM2EyIDIgMCAwIDEgMiAydjEuNSIvPjwvc3ZnPg%3D%3D" alt="Careers" height="24"></a>
 </p>
 </div>
