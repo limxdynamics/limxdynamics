@@ -14,7 +14,11 @@
 
 LimX Dynamics(逐际动力)는 풀사이즈 휴머노이드 로봇에 집중하는 범용 로봇 기업으로, 이족·사족 로봇 등 혁신적인 제품을 개발해 왔습니다.
 
-<p align="center"><a href="https://www.limxdynamics.com/">공식 홈페이지</a> · <a href="https://huggingface.co/limxdynamics">HuggingFace</a> · <a href="#빠른-시작">빠른 시작</a></p>
+<p align="center">
+  <a href="https://www.limxdynamics.com/"><img src="https://img.shields.io/badge/Website-24292f?style=flat&logo=googlechrome&logoColor=white&logoSize=auto" alt="Website" height="24"></a>&nbsp;
+  <a href="https://huggingface.co/limxdynamics"><img src="https://img.shields.io/badge/HuggingFace-24292f?style=flat&logo=huggingface&logoColor=white&logoSize=auto" alt="HuggingFace" height="24"></a>&nbsp;
+  <a href="https://modelscope.cn/organization/LimXDynamics?tab=all"><img src="https://img.shields.io/badge/ModelScope-24292f?style=flat&logo=modelscope&logoColor=white&logoSize=auto" alt="ModelScope" height="24"></a>
+</p>
 
 <h2 id="빠른-시작">빠른 시작</h2>
 

@@ -14,7 +14,11 @@
 
 LimX Dynamics is a general-purpose robotics company, focusing on full-size humanoid robots, and has developed innovative products such as biped and quadruped robots.
 
-<p align="center"><a href="https://www.limxdynamics.com/">Website</a> · <a href="https://huggingface.co/limxdynamics">HuggingFace</a> · <a href="#quick-start">Quick Start</a></p>
+<p align="center">
+  <a href="https://www.limxdynamics.com/"><img src="https://img.shields.io/badge/Website-24292f?style=flat&logo=googlechrome&logoColor=white&logoSize=auto" alt="Website" height="24"></a>&nbsp;
+  <a href="https://huggingface.co/limxdynamics"><img src="https://img.shields.io/badge/HuggingFace-24292f?style=flat&logo=huggingface&logoColor=white&logoSize=auto" alt="HuggingFace" height="24"></a>&nbsp;
+  <a href="https://modelscope.cn/organization/LimXDynamics?tab=all"><img src="https://img.shields.io/badge/ModelScope-24292f?style=flat&logo=modelscope&logoColor=white&logoSize=auto" alt="ModelScope" height="24"></a>
+</p>
 
 <h2 id="quick-start">Quick Start</h2>
 
