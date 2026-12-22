@@ -14,7 +14,9 @@ retry_wait_time = 2
 accept = ["200..=204", "429"]
 
 # LinkedIn returns HTTP 999 to automated clients. Exclude only our company page
-# so the rest of the link checks stay strict.
+# and our X profile (403 from GitHub-hosted runner IPs) so the rest of the link
+# checks stay strict.
 exclude = [
   '^https://www\.linkedin\.com/company/limx-dynamics(/home/?)?$',
+  '^https://x\.com/LimX_Dynamics/?$',
 ]
