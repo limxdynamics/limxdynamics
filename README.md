@@ -72,13 +72,13 @@ LimX Dynamics is a general-purpose robotics company, focusing on full-size human
 
 <sub>Check each repository for robot support.</sub>
 
-<details>
+<details open>
 <summary><b id="vla-framework-fluxvla">VLA framework (FluxVLA)</b></summary>
 <br>
 <a href="https://github.com/FluxVLA/FluxMimir">FluxMimir (data)</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA (training)</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger (corrections)</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim (simulation)</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis (evaluation)</a>
 </details>
 
-<details>
+<details open>
 <summary><b id="ecosystem--community">Ecosystem &amp; community</b></summary>
 <br>
 <a href="https://github.com/limxdynamics/awesome-limx">Awesome LimX</a> · <a href="https://github.com/limxdynamics/embodied-ai-insights">Monthly reports</a> · <a href="https://github.com/limxdynamics/troncamp-mani">TronCamp manipulation</a> · <a href="https://github.com/limxdynamics/troncamp-web-mani">TronCamp web</a> · <a href="https://github.com/limxdynamics/troncamp-web-locomotion">TronCamp locomotion</a> · <a href="https://github.com/limxdynamics/limxdynamics">Homepage</a>

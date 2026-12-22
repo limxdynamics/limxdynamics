@@ -72,13 +72,13 @@ LimX Dynamics（逐際動力）は、フルサイズのヒューマノイドロ�
 
 <sub>対応機種は各リポジトリでご確認ください。</sub>
 
-<details>
+<details open>
 <summary><b id="vla-フレームワークfluxvla">VLA フレームワーク（FluxVLA）</b></summary>
 <br>
 <a href="https://github.com/FluxVLA/FluxMimir">FluxMimir（データ）</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA（学習）</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger（人の修正）</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim（シミュレーション）</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis（評価）</a>
 </details>
 
-<details>
+<details open>
 <summary><b id="エコシステムとコミュニティ">エコシステムとコミュニティ</b></summary>
 <br>
 <a href="https://github.com/limxdynamics/awesome-limx">Awesome LimX</a> · <a href="https://github.com/limxdynamics/embodied-ai-insights">月次レポート</a> · <a href="https://github.com/limxdynamics/troncamp-mani">TronCamp manipulation</a> · <a href="https://github.com/limxdynamics/troncamp-web-mani">TronCamp web</a> · <a href="https://github.com/limxdynamics/troncamp-web-locomotion">TronCamp locomotion</a> · <a href="https://github.com/limxdynamics/limxdynamics">ホームページ</a>

@@ -72,13 +72,13 @@ LimX Dynamics(逐际动力)는 풀사이즈 휴머노이드 로봇에 집중하�
 
 <sub>지원 기종은 각 저장소에서 확인하세요.</sub>
 
-<details>
+<details open>
 <summary><b id="vla-프레임워크fluxvla">VLA 프레임워크(FluxVLA)</b></summary>
 <br>
 <a href="https://github.com/FluxVLA/FluxMimir">FluxMimir (데이터)</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA (학습)</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger (사람의 수정)</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim (시뮬레이션)</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis (평가)</a>
 </details>
 
-<details>
+<details open>
 <summary><b id="생태계와-커뮤니티">생태계와 커뮤니티</b></summary>
 <br>
 <a href="https://github.com/limxdynamics/awesome-limx">Awesome LimX</a> · <a href="https://github.com/limxdynamics/embodied-ai-insights">월간 리포트</a> · <a href="https://github.com/limxdynamics/troncamp-mani">TronCamp manipulation</a> · <a href="https://github.com/limxdynamics/troncamp-web-mani">TronCamp web</a> · <a href="https://github.com/limxdynamics/troncamp-web-locomotion">TronCamp locomotion</a> · <a href="https://github.com/limxdynamics/limxdynamics">홈페이지</a>

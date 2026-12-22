@@ -72,13 +72,13 @@ LimX Dynamics（逐际动力）是一家通用机器人公司，专注于全尺�
 
 <sub>各工具支持的机型请以对应仓库为准。</sub>
 
-<details>
+<details open>
 <summary><b id="vla-框架fluxvla">VLA 框架（FluxVLA）</b></summary>
 <br>
 <a href="https://github.com/FluxVLA/FluxMimir">FluxMimir（数据）</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA（训练）</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger（人工纠错）</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim（仿真）</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis（评测）</a>
 </details>
 
-<details>
+<details open>
 <summary><b id="生态与社区">生态与社区</b></summary>
 <br>
 <a href="https://github.com/limxdynamics/awesome-limx">Awesome LimX</a> · <a href="https://github.com/limxdynamics/embodied-ai-insights">月度报告</a> · <a href="https://github.com/limxdynamics/troncamp-mani">TronCamp manipulation</a> · <a href="https://github.com/limxdynamics/troncamp-web-mani">TronCamp web</a> · <a href="https://github.com/limxdynamics/troncamp-web-locomotion">TronCamp locomotion</a> · <a href="https://github.com/limxdynamics/limxdynamics">主页</a>
