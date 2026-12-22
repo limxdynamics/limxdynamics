@@ -1,0 +1,39 @@
+name: Check links
+
+on:
+  push:
+    paths:
+      - "README*.md"
+      - "doc/*.md"
+      - "lychee.toml"
+      - ".github/workflows/link-check.yml"
+  pull_request:
+    paths:
+      - "README*.md"
+      - "doc/*.md"
+      - "lychee.toml"
+      - ".github/workflows/link-check.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Check README and doc links and anchors
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --no-progress --verbose 'README*.md' 'doc/*.md'
+          fail: true
+          jobSummary: true

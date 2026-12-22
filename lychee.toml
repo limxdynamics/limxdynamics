@@ -1,0 +1,20 @@
+# Link-checker configuration (lychee 0.24+).
+# https://lychee.cli.rs/guides/config/
+
+# Check whether local Markdown/HTML fragment targets (#headings, #ids) exist.
+# v0.24 expects the enum form; "anchor-only" skips text fragments.
+include_fragments = "anchor-only"
+
+timeout = 30
+max_retries = 2
+retry_wait_time = 2
+
+# Accept normal success responses and rate limiting so a transient 429 does not
+# turn the check red. Everything else still fails the workflow.
+accept = ["200..=204", "429"]
+
+# LinkedIn returns HTTP 999 to automated clients. Exclude only our company page
+# so the rest of the link checks stay strict.
+exclude = [
+  '^https://www\.linkedin\.com/company/limx-dynamics(/home/?)?$',
+]
