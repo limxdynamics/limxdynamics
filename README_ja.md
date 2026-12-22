@@ -72,17 +72,13 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
 
 <sub>対応機種は各リポジトリでご確認ください。</sub>
 
-<details open>
-<summary><b id="vla-フレームワークfluxvla">VLA フレームワーク（FluxVLA）</b></summary>
-<br>
-<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir（データ）</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA（学習）</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger（人の修正）</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim（シミュレーション）</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis（評価）</a>
-</details>
+<h3 id="vla-フレームワークfluxvla">VLA フレームワーク（FluxVLA）</h3>
 
-<details open>
-<summary><b id="エコシステムとコミュニティ">エコシステムとコミュニティ</b></summary>
-<br>
+<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir（データ）</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA（学習）</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger（人の修正）</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim（シミュレーション）</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis（評価）</a>
+
+<h3 id="エコシステムとコミュニティ">エコシステムとコミュニティ</h3>
+
 <a href="https://github.com/limxdynamics/awesome-limx">Awesome LimX</a> · <a href="https://github.com/limxdynamics/embodied-ai-insights">月次レポート</a> · <a href="https://github.com/limxdynamics/troncamp-mani">TronCamp manipulation</a> · <a href="https://github.com/limxdynamics/troncamp-web-mani">TronCamp web</a> · <a href="https://github.com/limxdynamics/troncamp-web-locomotion">TronCamp locomotion</a> · <a href="https://github.com/limxdynamics/limxdynamics">ホームページ</a>
-</details>
 
 ---
 
@@ -104,9 +100,5 @@ LimX Dynamics は Embodied AI による破壊的イノベーションに取り�
   <a href="https://x.com/LimX_Dynamics"><img src="https://img.shields.io/badge/X-24292f?style=flat&logo=x&logoColor=white&logoSize=auto" alt="X" height="24"></a>&nbsp;
   <a href="https://www.linkedin.com/company/limx-dynamics/home/"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" height="24"></a>&nbsp;
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_official_en.png"><img src="https://img.shields.io/badge/WeChat-24292f?style=flat&logo=wechat&logoColor=white&logoSize=auto" alt="WeChat" height="24"></a>
-</p>
-
-<p align="center">
-  <a href="https://career.limxdynamics.com/"><img src="https://img.shields.io/badge/Careers-24292f?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iNy41IiB3aWR0aD0iMTgiIGhlaWdodD0iMTIuNSIgcng9IjIiLz48cGF0aCBkPSJNOC41IDcuNVY2YTIgMiAwIDAgMSAyLTJoM2EyIDIgMCAwIDEgMiAydjEuNSIvPjwvc3ZnPg%3D%3D" alt="Careers" height="24"></a>
 </p>
 </div>
