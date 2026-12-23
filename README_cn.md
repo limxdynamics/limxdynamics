@@ -74,7 +74,7 @@ LimX Dynamics 致力于以具身智能（Embodied AI）驱动颠覆式创新。�
 
 <h3 id="vla-框架fluxvla">VLA 框架（FluxVLA）</h3>
 
-<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir（数据）</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA（训练）</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger（人工纠错）</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim（仿真）</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis（评测）</a>
+<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir（数据）</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA（训练）</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger（人工纠错）</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim（仿真）</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis（评测）</a> · <a href="https://github.com/FluxVLA/FluxHermes">FluxHermes（部署）</a>
 
 <h3 id="生态与社区">生态与社区</h3>
 

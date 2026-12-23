@@ -76,7 +76,7 @@ LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is
 
 <h3 id="vla-framework-fluxvla">VLA framework (FluxVLA)</h3>
 
-<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir (data)</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA (training)</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger (corrections)</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim (simulation)</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis (evaluation)</a>
+<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir (data)</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA (training)</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger (corrections)</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim (simulation)</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis (evaluation)</a> · <a href="https://github.com/FluxVLA/FluxHermes">FluxHermes (deployment)</a>
 
 <h3 id="ecosystem--community">Ecosystem &amp; community</h3>
 

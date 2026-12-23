@@ -74,7 +74,7 @@ LimX Dynamics는 Embodied AI를 통한 파괴적 혁신에 힘쓰며, 범용 인
 
 <h3 id="vla-프레임워크fluxvla">VLA 프레임워크(FluxVLA)</h3>
 
-<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir (데이터)</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA (학습)</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger (사람의 수정)</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim (시뮬레이션)</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis (평가)</a>
+<a href="https://github.com/FluxVLA/FluxMimir">FluxMimir (데이터)</a> · <a href="https://github.com/FluxVLA/FluxVLA">FluxVLA (학습)</a> · <a href="https://github.com/FluxVLA/FluxDAgger">FluxDAgger (사람의 수정)</a> · <a href="https://github.com/FluxVLA/FluxBisim">FluxBisim (시뮬레이션)</a> · <a href="https://github.com/FluxVLA/FluxThemis">FluxThemis (평가)</a> · <a href="https://github.com/FluxVLA/FluxHermes">FluxHermes (배포)</a>
 
 <h3 id="생태계와-커뮤니티">생태계와 커뮤니티</h3>
 
