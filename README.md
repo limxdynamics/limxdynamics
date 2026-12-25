@@ -12,6 +12,9 @@
   </picture>
 </p>
 
+> [!IMPORTANT]
+> **Official GitHub account.** `limxdynamics` is the only official GitHub account of LimX Dynamics. We do not operate any other GitHub accounts. Any other account claiming to be LimX Dynamics or to represent the company is an impersonator and is not affiliated with us. Please verify official channels through [limxdynamics.com](https://www.limxdynamics.com/).
+
 LimX Dynamics is a general-purpose robotics company, focusing on full-size humanoid robots, and has developed innovative products such as biped and quadruped robots.
 
 LimX Dynamics is dedicated to disruptive innovations by Embodied AI. The goal is to unleash the generalization of Artificial General Intelligence (AGI) in the physical world. Based on revolutionizing core software and hardware technologies, and building a first-of-its-kind foundation model for humanoid robots, we aim to achieve a loco-manipulation robotics platform and Embodied AI tool kits for innovators and integrators. We promote the widespread applications of Embodied AI across B2B & B2C sectors, including R&D, manufacturing, business and household services.
